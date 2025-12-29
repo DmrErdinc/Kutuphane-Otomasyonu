@@ -1,0 +1,357 @@
+@model List<KutuphaneOtomasyon_Entity.Entities.KitapKopya>
+@{
+    ViewData["Title"] = "Kitap Kopyaları";
+}
+
+<div class="animate-fade-in">
+    <div class="mb-5">
+        <a href="/Kitap/Index" class="back-link mb-2 d-inline-flex align-items-center">
+            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M15 19l-7-7 7-7"></path></svg>
+            <span>Envantere Dön</span>
+        </a>
+        <h2 class="fw-bold text-white mb-1">@(ViewBag.Kitap?.Baslik ?? "Kitap") - Fiziksel Kopyalar</h2>
+        <p class="text-muted">Kitabın raflardaki fiziksel kopyalarını ve durumlarını yönetin.</p>
+    </div>
+
+    @if (TempData["SuccessMessage"] != null)
+    {
+        <div class="alert alert-success alert-dismissible fade show mb-4" role="alert" style="border-radius: 15px;">
+            <svg class="me-2" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"></path></svg>
+            @TempData["SuccessMessage"]
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+        </div>
+    }
+
+    @if (TempData["ErrorMessage"] != null)
+    {
+        <div class="alert alert-danger alert-dismissible fade show mb-4" role="alert" style="border-radius: 15px;">
+             <svg class="me-2" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+            @TempData["ErrorMessage"]
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+        </div>
+    }
+
+    <div class="row g-4">
+        <!-- Kopya Ekle Formu -->
+        <div class="col-lg-5">
+            <div class="card premium-dark-card border-0 shadow-lg p-4 sticky-top" style="top: 100px;">
+                <div class="d-flex align-items-center mb-4">
+                    <div class="icon-shape-premium bg-gradient-primary me-3">
+                        <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 4v16m8-8H4"></path></svg>
+                    </div>
+                    <h5 class="text-white fw-bold mb-0">Yeni Kopya Tanımla</h5>
+                </div>
+                <form asp-action="KopyaEkle" method="post">
+                    <input type="hidden" name="KitapId" value="@ViewBag.KitapId" />
+                    <div class="mb-4">
+                        <label class="form-label-premium">RAF KONUMU</label>
+                        <div class="input-with-icon">
+                            <input type="text" name="RafKonumu" class="form-control premium-input" placeholder="Örn: A-12 / Raf 4" required />
+                            <svg class="field-icon" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-add-premium w-100 py-3 shadow-primary">
+                        <svg class="me-2" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M12 4v16m8-8H4"></path></svg>
+                        Kopyayı Envantere Ekle
+                    </button>
+                    <p class="extra-small text-muted mt-3 text-center mb-0">Fiziksel kopyalar eklendiğinde 'Mevcut' olarak işaretlenir.</p>
+                </form>
+            </div>
+        </div>
+
+        <!-- Mevcut Kopyalar Listesi -->
+        <div class="col-lg-7">
+            <div class="card premium-dark-card border-0 shadow-lg overflow-hidden">
+                <div class="card-header bg-transparent border-0 p-4">
+                    <h5 class="text-white fw-bold mb-0">Kayıtlı Kopyalar (@(Model?.Count ?? 0))</h5>
+                </div>
+                <div class="table-responsive">
+                    <table class="table table-dark-premium mb-0">
+                        <thead>
+                            <tr>
+                                <th class="ps-4">Kopya ID</th>
+                                <th>Raf Konumu</th>
+                                <th>Durum</th>
+                                <th class="text-end pe-4">İşlem</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @if (Model != null && Model.Any())
+                            {
+                                foreach (var item in Model)
+                                {
+                                    <tr class="align-middle">
+                                        <td class="ps-4">
+                                            <span class="badge badge-id-dark">#@item.KopyaId</span>
+                                        </td>
+                                        <td>
+                                            <div class="d-flex align-items-center">
+                                                <svg class="me-2 text-slate-400" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                                                <span class="text-white fw-medium">@item.RafKonumu</span>
+                                            </div>
+                                        </td>
+                                        <td>
+                                            @if (item.Durum == KutuphaneOtomasyon_Entity.Enums.KopyaDurumu.Mevcut)
+                                            {
+                                                <span class="badge badge-success-premium">
+                                                    <span class="status-dot-pulse"></span>
+                                                    Mevcut
+                                                </span>
+                                            }
+                                            else if (item.Durum == KutuphaneOtomasyon_Entity.Enums.KopyaDurumu.OduncVerildi)
+                                            {
+                                                <span class="badge badge-warning-premium">Ödünçte</span>
+                                            }
+                                            else if (item.Durum == KutuphaneOtomasyon_Entity.Enums.KopyaDurumu.Hasarli)
+                                            {
+                                                <span class="badge badge-danger-premium">Hasarlı</span>
+                                            }
+                                            else
+                                            {
+                                                <span class="badge badge-dark-premium">@item.Durum</span>
+                                            }
+                                        </td>
+                                        <td class="text-end pe-4">
+                                            <button onclick="confirmDeleteKopya(@item.KopyaId, @item.KitapId)" class="btn btn-delete-premium">
+                                                <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"></path></svg>
+                                            </button>
+                                        </td>
+                                    </tr>
+                                }
+                            }
+                            else
+                            {
+                                <tr>
+                                    <td colspan="4" class="text-center py-5">
+                                        <div class="empty-state-icon mb-3">
+                                            <svg width="48" height="48" fill="none" stroke="currentColor" stroke-width="1" viewBox="0 0 24 24"><path d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"></path></svg>
+                                        </div>
+                                        <p class="text-muted mb-0">Bu kitap için henüz fiziksel kopya eklenmemiş.</p>
+                                    </td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    .animate-fade-in { animation: fadeIn 0.8s ease-out; }
+    @@keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+
+    .premium-dark-card {
+        background: rgba(15, 23, 42, 0.4);
+        backdrop-filter: blur(25px);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        border-radius: 24px;
+    }
+
+    .icon-shape-premium {
+        width: 48px;
+        height: 48px;
+        border-radius: 14px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .bg-gradient-primary { background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%); }
+
+    .form-label-premium {
+        color: #94a3b8;
+        font-weight: 800;
+        font-size: 0.75rem;
+        letter-spacing: 0.05em;
+        margin-bottom: 12px;
+        display: block;
+        text-transform: uppercase;
+    }
+
+    .premium-input {
+        background: rgba(0, 0, 0, 0.3) !important;
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        color: white !important;
+        padding: 14px 20px;
+        padding-right: 45px;
+        border-radius: 14px;
+        transition: all 0.3s ease;
+    }
+    .premium-input:focus {
+        background: rgba(0, 0, 0, 0.4) !important;
+        border-color: #6366f1;
+        box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.15);
+        transform: translateY(-2px);
+    }
+
+    .input-with-icon { position: relative; }
+    .field-icon {
+        position: absolute;
+        right: 15px;
+        top: 50%;
+        transform: translateY(-50%);
+        color: #64748b;
+        pointer-events: none;
+    }
+
+    .btn-add-premium {
+        background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%);
+        color: white !important;
+        border: none;
+        border-radius: 14px;
+        font-weight: 700;
+        font-size: 1rem;
+        transition: all 0.3s ease;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .btn-add-premium:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 12px 24px rgba(99, 102, 241, 0.4);
+        color: white !important;
+    }
+    .shadow-primary { box-shadow: 0 4px 15px rgba(99, 102, 241, 0.3); }
+
+    .table-dark-premium {
+        --bs-table-bg: transparent;
+        --bs-table-color: #cbd5e1;
+        --bs-table-border-color: rgba(255, 255, 255, 0.05);
+    }
+    .table-dark-premium thead th {
+        background: rgba(255, 255, 255, 0.02);
+        color: #64748b;
+        font-weight: 800;
+        font-size: 0.75rem;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+        padding: 18px 15px;
+        border-bottom: 2px solid rgba(255, 255, 255, 0.05);
+    }
+    .table-dark-premium tbody td {
+        padding: 18px 15px;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+    }
+
+    .badge-id-dark {
+        background: rgba(99, 102, 241, 0.15);
+        color: #818cf8;
+        padding: 6px 12px;
+        border-radius: 8px;
+        font-weight: 700;
+        font-size: 0.75rem;
+    }
+
+    .badge-success-premium {
+        background: rgba(16, 185, 129, 0.15);
+        color: #10b981;
+        padding: 8px 14px;
+        border-radius: 10px;
+        font-weight: 700;
+        font-size: 0.75rem;
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+    }
+    .badge-warning-premium {
+        background: rgba(245, 158, 11, 0.15);
+        color: #f59e0b;
+        padding: 8px 14px;
+        border-radius: 10px;
+        font-weight: 700;
+        font-size: 0.75rem;
+    }
+    .badge-danger-premium {
+        background: rgba(239, 68, 68, 0.15);
+        color: #ef4444;
+        padding: 8px 14px;
+        border-radius: 10px;
+        font-weight: 700;
+        font-size: 0.75rem;
+    }
+    .badge-dark-premium {
+        background: rgba(100, 116, 139, 0.15);
+        color: #94a3b8;
+        padding: 8px 14px;
+        border-radius: 10px;
+        font-weight: 700;
+        font-size: 0.75rem;
+    }
+
+    .status-dot-pulse {
+        width: 6px;
+        height: 6px;
+        background: #10b981;
+        border-radius: 50%;
+        display: inline-block;
+        animation: pulse 2s infinite;
+    }
+    @@keyframes pulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.4; }
+    }
+
+    .btn-delete-premium {
+        background: rgba(239, 68, 68, 0.1);
+        color: #ef4444 !important;
+        border: 1px solid rgba(239, 68, 68, 0.2);
+        border-radius: 10px;
+        padding: 8px 12px;
+        transition: all 0.3s ease;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .btn-delete-premium:hover {
+        background: #ef4444;
+        color: white !important;
+        transform: translateY(-2px);
+        box-shadow: 0 4px 12px rgba(239, 68, 68, 0.4);
+    }
+
+    .back-link {
+        color: #94a3b8;
+        text-decoration: none;
+        font-weight: 700;
+        transition: 0.3s;
+        gap: 8px;
+    }
+    .back-link:hover {
+        color: white;
+        padding-left: 5px;
+    }
+
+    .extra-small { font-size: 0.7rem; }
+    .text-slate-400 { color: #94a3b8; }
+
+    .empty-state-icon {
+        color: #475569;
+        opacity: 0.5;
+    }
+</style>
+
+@section Scripts {
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script>
+        function confirmDeleteKopya(id, kitapId) {
+            Swal.fire({
+                title: 'Kopya Silinsin mi?',
+                text: "Bu kopya envanterden kalıcı olarak çıkarılacaktır.",
+                icon: 'warning',
+                background: '#0f172a',
+                color: '#fff',
+                showCancelButton: true,
+                confirmButtonColor: '#ef4444',
+                cancelButtonColor: '#334155',
+                confirmButtonText: 'Evet, Sil',
+                cancelButtonText: 'Vazgeç',
+                borderRadius: '20px'
+            }).then((result) => {
+                if (result.isConfirmed) {
+                    window.location.href = `/KitapKopya/KopyaSil/${id}?kitapId=${kitapId}`;
+                }
+            })
+        }
+    </script>
+}

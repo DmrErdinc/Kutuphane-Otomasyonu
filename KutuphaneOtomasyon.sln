@@ -1,0 +1,55 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36603.0 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KutuphaneOtomasyon", "KutuphaneOtomasyon\KutuphaneOtomasyon.csproj", "{1DFA5931-992E-4903-97F1-C81BE7ABC49E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KutuphaneOtomasyon-Bussiness", "KutuphaneOtomasyon-Bussiness\KutuphaneOtomasyon-Bussiness.csproj", "{72D0D471-B30D-4237-BAEC-BBD44753D354}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KutuphaneOtomasyon-DataAccess", "KutuphaneOtomasyon-DataAccess\KutuphaneOtomasyon-DataAccess.csproj", "{7C2D6138-0E81-4890-BB27-C0C7C74891C9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KutuphaneOtomasyon-Dto", "KutuphaneOtomasyon-Dto\KutuphaneOtomasyon-Dto.csproj", "{1BE44140-08B4-4FD9-9154-AD6C0306E8EF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KutuphaneOtomasyon-Entity", "KutuphaneOtomasyon-Entity\KutuphaneOtomasyon-Entity.csproj", "{784D2BBE-D6C1-41E8-B067-D85CE6C00311}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KutuphaneOtomasyon-UI", "KutuphaneOtomasyon-UI\KutuphaneOtomasyon-UI.csproj", "{EE65634D-3B0C-4A8B-9330-241F3EEC6988}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1DFA5931-992E-4903-97F1-C81BE7ABC49E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1DFA5931-992E-4903-97F1-C81BE7ABC49E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1DFA5931-992E-4903-97F1-C81BE7ABC49E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1DFA5931-992E-4903-97F1-C81BE7ABC49E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{72D0D471-B30D-4237-BAEC-BBD44753D354}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{72D0D471-B30D-4237-BAEC-BBD44753D354}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{72D0D471-B30D-4237-BAEC-BBD44753D354}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{72D0D471-B30D-4237-BAEC-BBD44753D354}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7C2D6138-0E81-4890-BB27-C0C7C74891C9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7C2D6138-0E81-4890-BB27-C0C7C74891C9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7C2D6138-0E81-4890-BB27-C0C7C74891C9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7C2D6138-0E81-4890-BB27-C0C7C74891C9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1BE44140-08B4-4FD9-9154-AD6C0306E8EF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1BE44140-08B4-4FD9-9154-AD6C0306E8EF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1BE44140-08B4-4FD9-9154-AD6C0306E8EF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1BE44140-08B4-4FD9-9154-AD6C0306E8EF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{784D2BBE-D6C1-41E8-B067-D85CE6C00311}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{784D2BBE-D6C1-41E8-B067-D85CE6C00311}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{784D2BBE-D6C1-41E8-B067-D85CE6C00311}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{784D2BBE-D6C1-41E8-B067-D85CE6C00311}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EE65634D-3B0C-4A8B-9330-241F3EEC6988}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EE65634D-3B0C-4A8B-9330-241F3EEC6988}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EE65634D-3B0C-4A8B-9330-241F3EEC6988}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EE65634D-3B0C-4A8B-9330-241F3EEC6988}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {641E26D6-F923-47BF-B130-1B41D14A73F5}
+	EndGlobalSection
+EndGlobal

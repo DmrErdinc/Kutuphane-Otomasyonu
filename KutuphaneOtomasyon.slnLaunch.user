@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "KutuphaneOtomasyon\\KutuphaneOtomasyon.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "KutuphaneOtomasyon-UI\\KutuphaneOtomasyon-UI.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

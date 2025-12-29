@@ -1,0 +1,1072 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "KutuphaneOtomasyon",
+    "version": "1.0"
+  },
+  "paths": {
+    "/api/Account/Register": {
+      "post": {
+        "tags": [
+          "Account"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RegisterDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RegisterDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/RegisterDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Account/Login": {
+      "post": {
+        "tags": [
+          "Account"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/LoginDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/LoginDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/LoginDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Ceza": {
+      "get": {
+        "tags": [
+          "Ceza"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Ceza/Odenmemis": {
+      "get": {
+        "tags": [
+          "Ceza"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Ceza/Uye/{uyeId}": {
+      "get": {
+        "tags": [
+          "Ceza"
+        ],
+        "parameters": [
+          {
+            "name": "uyeId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Ceza/Ode/{cezaId}": {
+      "post": {
+        "tags": [
+          "Ceza"
+        ],
+        "parameters": [
+          {
+            "name": "cezaId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Ceza/PuanSiralamasi": {
+      "get": {
+        "tags": [
+          "Ceza"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Ceza/Istatistikler": {
+      "get": {
+        "tags": [
+          "Ceza"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Kitap": {
+      "get": {
+        "tags": [
+          "Kitap"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Kitap"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/KitapEkleDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/KitapEkleDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/KitapEkleDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "Kitap"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/KitapGuncelleDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/KitapGuncelleDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/KitapGuncelleDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Kitap/{id}": {
+      "delete": {
+        "tags": [
+          "Kitap"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "get": {
+        "tags": [
+          "Kitap"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/KitapKopya/{kitapId}": {
+      "get": {
+        "tags": [
+          "KitapKopya"
+        ],
+        "parameters": [
+          {
+            "name": "kitapId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/KitapKopya": {
+      "post": {
+        "tags": [
+          "KitapKopya"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/KitapKopya"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/KitapKopya"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/KitapKopya"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/KitapKopya/{id}": {
+      "delete": {
+        "tags": [
+          "KitapKopya"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Odunc/MevcutKopyalar": {
+      "get": {
+        "tags": [
+          "Odunc"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Odunc/TestKopyalar": {
+      "get": {
+        "tags": [
+          "Odunc"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Odunc": {
+      "get": {
+        "tags": [
+          "Odunc"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Odunc/OduncVer": {
+      "post": {
+        "tags": [
+          "Odunc"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/OduncAlDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/OduncAlDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/OduncAlDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Odunc/IadeAl/{loanId}": {
+      "post": {
+        "tags": [
+          "Odunc"
+        ],
+        "parameters": [
+          {
+            "name": "loanId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Odunc/AktifOduncler": {
+      "get": {
+        "tags": [
+          "Odunc"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Odunc/EnCokOkunanlar": {
+      "get": {
+        "tags": [
+          "Odunc"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Odunc/UyeBazindaOdunc": {
+      "get": {
+        "tags": [
+          "Odunc"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Uye": {
+      "get": {
+        "tags": [
+          "Uye"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Uye"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UyeEkleDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UyeEkleDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/UyeEkleDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "Uye"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UyeGuncelleDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UyeGuncelleDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/UyeGuncelleDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Uye/{id}": {
+      "delete": {
+        "tags": [
+          "Uye"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "get": {
+        "tags": [
+          "Uye"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "GecikmeCeza": {
+        "required": [
+          "oduncId",
+          "uyeId"
+        ],
+        "type": "object",
+        "properties": {
+          "cezaId": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "oduncId": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "uyeId": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "gecikmeGunSayisi": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "gunlukCezaTutari": {
+            "type": "number",
+            "format": "double"
+          },
+          "toplamCezaTutari": {
+            "type": "number",
+            "format": "double"
+          },
+          "dusulenPuan": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "olusturmaTarihi": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "odenmeDurumu": {
+            "type": "boolean"
+          },
+          "odemeTarihi": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "odunc": {
+            "$ref": "#/components/schemas/Odunc"
+          },
+          "uye": {
+            "$ref": "#/components/schemas/Uye"
+          }
+        },
+        "additionalProperties": false
+      },
+      "Kitap": {
+        "required": [
+          "baslik",
+          "isbn",
+          "yazar"
+        ],
+        "type": "object",
+        "properties": {
+          "kitapId": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "isbn": {
+            "maxLength": 20,
+            "minLength": 0,
+            "type": "string"
+          },
+          "baslik": {
+            "maxLength": 200,
+            "minLength": 0,
+            "type": "string"
+          },
+          "yazar": {
+            "maxLength": 100,
+            "minLength": 0,
+            "type": "string"
+          },
+          "yayinYili": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "kategori": {
+            "maxLength": 100,
+            "minLength": 0,
+            "type": "string",
+            "nullable": true
+          },
+          "kopyalar": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/KitapKopya"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "KitapEkleDto": {
+        "required": [
+          "baslik",
+          "isbn",
+          "kategori",
+          "yazar"
+        ],
+        "type": "object",
+        "properties": {
+          "isbn": {
+            "minLength": 1,
+            "pattern": "^(?=(?:\\D*\\d){10}(?:(?:\\D*\\d){3})?$)[\\d-]+$",
+            "type": "string"
+          },
+          "baslik": {
+            "maxLength": 200,
+            "minLength": 2,
+            "type": "string"
+          },
+          "yazar": {
+            "maxLength": 100,
+            "minLength": 0,
+            "type": "string"
+          },
+          "yayinYili": {
+            "maximum": 2100,
+            "minimum": 1000,
+            "type": "integer",
+            "format": "int32"
+          },
+          "kategori": {
+            "minLength": 1,
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      },
+      "KitapGuncelleDto": {
+        "required": [
+          "baslik",
+          "isbn",
+          "kategori",
+          "yazar"
+        ],
+        "type": "object",
+        "properties": {
+          "kitapId": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "isbn": {
+            "minLength": 1,
+            "pattern": "^(?=(?:\\D*\\d){10}(?:(?:\\D*\\d){3})?$)[\\d-]+$",
+            "type": "string"
+          },
+          "baslik": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "yazar": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "yayinYili": {
+            "maximum": 2100,
+            "minimum": 1000,
+            "type": "integer",
+            "format": "int32"
+          },
+          "kategori": {
+            "minLength": 1,
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      },
+      "KitapKopya": {
+        "required": [
+          "durum",
+          "kitapId"
+        ],
+        "type": "object",
+        "properties": {
+          "kopyaId": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "kitapId": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "kitap": {
+            "$ref": "#/components/schemas/Kitap"
+          },
+          "rafKonumu": {
+            "maxLength": 50,
+            "minLength": 0,
+            "type": "string",
+            "nullable": true
+          },
+          "durum": {
+            "$ref": "#/components/schemas/KopyaDurumu"
+          },
+          "oduncler": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Odunc"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "KopyaDurumu": {
+        "enum": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "type": "integer",
+        "format": "int32"
+      },
+      "LoginDto": {
+        "type": "object",
+        "properties": {
+          "userName": {
+            "type": "string",
+            "nullable": true
+          },
+          "password": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "Odunc": {
+        "required": [
+          "kopyaId",
+          "sonTeslimTarihi",
+          "uyeId",
+          "verilmeTarihi"
+        ],
+        "type": "object",
+        "properties": {
+          "oduncId": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "kopyaId": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "kopya": {
+            "$ref": "#/components/schemas/KitapKopya"
+          },
+          "uyeId": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "uye": {
+            "$ref": "#/components/schemas/Uye"
+          },
+          "verilmeTarihi": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "sonTeslimTarihi": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "iadeTarihi": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "OduncAlDto": {
+        "type": "object",
+        "properties": {
+          "uyeId": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "kopyaId": {
+            "type": "integer",
+            "format": "int32"
+          }
+        },
+        "additionalProperties": false
+      },
+      "RegisterDto": {
+        "type": "object",
+        "properties": {
+          "adSoyad": {
+            "type": "string",
+            "nullable": true
+          },
+          "userName": {
+            "type": "string",
+            "nullable": true
+          },
+          "email": {
+            "type": "string",
+            "nullable": true
+          },
+          "password": {
+            "type": "string",
+            "nullable": true
+          },
+          "adminCode": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "Uye": {
+        "required": [
+          "adSoyad",
+          "durum",
+          "email",
+          "tur"
+        ],
+        "type": "object",
+        "properties": {
+          "uyeId": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "adSoyad": {
+            "maxLength": 100,
+            "minLength": 0,
+            "type": "string"
+          },
+          "email": {
+            "maxLength": 100,
+            "minLength": 0,
+            "type": "string",
+            "format": "email"
+          },
+          "telefon": {
+            "maxLength": 20,
+            "minLength": 0,
+            "type": "string",
+            "nullable": true
+          },
+          "katilmaTarihi": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "durum": {
+            "$ref": "#/components/schemas/UyeDurumu"
+          },
+          "tur": {
+            "$ref": "#/components/schemas/UyeTuru"
+          },
+          "puan": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "toplamCeza": {
+            "type": "number",
+            "format": "double"
+          },
+          "oduncler": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Odunc"
+            },
+            "nullable": true
+          },
+          "cezalar": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/GecikmeCeza"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "UyeDurumu": {
+        "enum": [
+          1,
+          2,
+          3
+        ],
+        "type": "integer",
+        "format": "int32"
+      },
+      "UyeEkleDto": {
+        "required": [
+          "adSoyad",
+          "email",
+          "telefon"
+        ],
+        "type": "object",
+        "properties": {
+          "adSoyad": {
+            "maxLength": 100,
+            "minLength": 3,
+            "type": "string"
+          },
+          "email": {
+            "minLength": 1,
+            "type": "string",
+            "format": "email"
+          },
+          "telefon": {
+            "minLength": 1,
+            "pattern": "^(05|5)\\d{9}$",
+            "type": "string"
+          },
+          "durum": {
+            "$ref": "#/components/schemas/UyeDurumu"
+          },
+          "tur": {
+            "$ref": "#/components/schemas/UyeTuru"
+          }
+        },
+        "additionalProperties": false
+      },
+      "UyeGuncelleDto": {
+        "required": [
+          "adSoyad",
+          "email",
+          "telefon"
+        ],
+        "type": "object",
+        "properties": {
+          "uyeId": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "adSoyad": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "email": {
+            "minLength": 1,
+            "type": "string",
+            "format": "email"
+          },
+          "telefon": {
+            "minLength": 1,
+            "pattern": "^(05|5)\\d{9}$",
+            "type": "string"
+          },
+          "durum": {
+            "$ref": "#/components/schemas/UyeDurumu"
+          },
+          "tur": {
+            "$ref": "#/components/schemas/UyeTuru"
+          }
+        },
+        "additionalProperties": false
+      },
+      "UyeTuru": {
+        "enum": [
+          1,
+          2
+        ],
+        "type": "integer",
+        "format": "int32"
+      }
+    }
+  }
+}

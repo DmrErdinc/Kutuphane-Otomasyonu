@@ -1,0 +1,389 @@
+@{
+    ViewData["Title"] = "Istatistiksel Raporlar";
+}
+
+<div class="animate-fade-in">
+    <div class="mb-5">
+        <h2 class="fw-bold text-white mb-1">Kütüphane Analizleri</h2>
+        <p class="text-muted">Kütüphanenizin kullanım verilerini ve trendlerini inceleyin.</p>
+    </div>
+    <div class="row g-4 mb-5">
+        <!-- R1: Top 10 Books -->
+        <div class="col-lg-6">
+            <div class="card premium-dark-card border-0 h-100">
+                <div class="card-header border-0 bg-transparent p-4">
+                    <h5 class="text-white fw-bold mb-0">En Çok Okunan 10 Kitap</h5>
+                    <small class="text-muted">Son 30 gün verilerine göre</small>
+                </div>
+                <div class="card-body p-0">
+                    <div class="table-responsive">
+                        <table class="table table-dark-premium mb-0">
+                            <thead>
+                                <tr>
+                                    <th class="ps-4">Kitap Adı</th>
+                                    <th class="text-end pe-4">Ödünç Sayısı</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @if (ViewBag.TopBooks != null && ViewBag.TopBooks.Count > 0)
+                                {
+                                    foreach (var item in ViewBag.TopBooks)
+                                    {
+                                        <tr>
+                                            <td class="ps-4 text-white">@item.baslik</td>
+                                            <td class="text-end pe-4"><span class="stat-badge">@item.count</span></td>
+                                        </tr>
+                                    }
+                                }
+                                else
+                                {
+                                    <tr><td colspan="2" class="text-center py-4 text-muted small">Veri bulunamadı.</td></tr>
+                                }
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- R3: Member-based Stats -->
+        <div class="col-lg-6">
+            <div class="card premium-dark-card border-0 h-100">
+                <div class="card-header border-0 bg-transparent p-4">
+                    <h5 class="text-white fw-bold mb-0">Üye Aktivite Raporu</h5>
+                    <small class="text-muted">Toplam ödünç sayıları (Azalan)</small>
+                </div>
+                <div class="card-body p-0">
+                    <div class="table-responsive">
+                        <table class="table table-dark-premium mb-0">
+                            <thead>
+                                <tr>
+                                    <th class="ps-4">Üye Ad Soyad</th>
+                                    <th class="text-end pe-4">Toplam Okuma</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @if (ViewBag.MemberLoans != null && ViewBag.MemberLoans.Count > 0)
+                                {
+                                    foreach (var item in ViewBag.MemberLoans)
+                                    {
+                                        <tr>
+                                            <td class="ps-4 text-white">@item.uyeAd</td>
+                                            <td class="text-end pe-4">@item.count Adet</td>
+                                        </tr>
+                                    }
+                                }
+                                else
+                                {
+                                    <tr><td colspan="2" class="text-center py-4 text-muted small">Veri bulunamadı.</td></tr>
+                                }
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- R2: Active Loans List -->
+    <div class="row">
+        <div class="col-12">
+            <div class="card premium-dark-card border-0">
+                <div class="card-header border-0 bg-transparent p-4">
+                    <h4 class="text-white fw-bold mb-0">Aktif Emanetler & Gecikme Takibi</h4>
+                    <p class="text-muted small mb-0">Şu an okumada olan kitapların detaylı listesi</p>
+                </div>
+                <div class="card-body p-0">
+                    <div class="table-responsive">
+                        <table class="table table-dark-premium mb-0">
+                            <thead>
+                                <tr>
+                                    <th class="ps-4">Üye</th>
+                                    <th>Kitap</th>
+                                    <th>Son Teslim Tarihi</th>
+                                    <th class="text-end pe-4">Gecikme Durumu</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @if (ViewBag.ActiveLoans != null && ViewBag.ActiveLoans.Count > 0)
+                                {
+                                    foreach (var item in ViewBag.ActiveLoans)
+                                    {
+                                        var sonTeslim = item.sonTeslimTarihi != null ? ((DateTime)item.sonTeslimTarihi).ToString("dd.MM.yyyy") : "-";
+                                        var gecikme = item.gecikmeGunSayisi != null ? (int)item.gecikmeGunSayisi : 0;
+                                        
+                                        <tr>
+                                            <td class="ps-4 text-white">@item.uyeAdSoyad</td>
+                                            <td>@item.kitapBaslik</td>
+                                            <td>@sonTeslim</td>
+                                            <td class="text-end pe-4">
+                                                @if (gecikme > 0)
+                                                {
+                                                    <span class="badge badge-danger-premium">@gecikme Gün Gecikti</span>
+                                                }
+                                                else
+                                                {
+                                                    <span class="badge badge-info-premium">@Math.Abs(gecikme) Gün Kaldı</span>
+                                                }
+                                            </td>
+                                        </tr>
+                                    }
+                                }
+                                else
+                                {
+                                    <tr><td colspan="4" class="text-center py-5 text-muted">Aktif ödünç kaydı bulunamadı.</td></tr>
+                                }
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Ceza İstatistikleri -->
+    @if (ViewBag.CezaIstatistik != null)
+    {
+        <div class="row g-4 mt-4 mb-5">
+            <div class="col-12">
+                <h4 class="text-white fw-bold mb-4">💰 Ceza & Tahsilat Özeti</h4>
+            </div>
+            <div class="col-md-12">
+                <div class="stat-card-premium">
+                    <div class="stat-icon-wrap bg-danger-soft">
+                        <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    </div>
+                    <div class="stat-content-wrap">
+                        <span class="stat-label-premium">Toplam Ceza Tutarı</span>
+                        <span class="stat-value-premium text-danger">@(String.Format("{0:C2}", (decimal)ViewBag.CezaIstatistik.toplamCezaTutari))</span>
+                    </div>
+                </div>
+            </div>
+            @* <div class="col-md-4">
+                <div class="stat-card-premium">
+                    <div class="stat-icon-wrap bg-success-soft">
+                        <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    </div>
+                    <div class="stat-content-wrap">
+                        <span class="stat-label-premium">Tahsil Edilen</span>
+                        <span class="stat-value-premium text-success">@(String.Format("{0:C2}", (decimal)ViewBag.CezaIstatistik.tahsilEdilenTutar))</span>
+                    </div>
+                </div>
+            </div> *@
+            @* <div class="col-md-6">
+                <div class="stat-card-premium">
+                    <div class="stat-icon-wrap bg-warning-soft">
+                        <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    </div>
+                    <div class="stat-content-wrap">
+                        <span class="stat-label-premium">Bekleyen Tahsilat</span>
+                        <span class="stat-value-premium text-warning">@(String.Format("{0:C2}", (decimal)ViewBag.CezaIstatistik.bekleyenTutar))</span>
+                    </div>
+                </div>
+            </div> *@
+        </div>
+    }
+
+    <!-- Üye Puan Sıralaması -->
+    <div class="row">
+        <div class="col-12">
+            <div class="card premium-dark-card border-0">
+                <div class="card-header border-0 bg-transparent p-4">
+                    <h4 class="text-white fw-bold mb-0">🏆 Üye Puan Sıralaması</h4>
+                    <p class="text-muted small mb-0">En yüksek puanlı üyeler</p>
+                </div>
+                <div class="card-body p-0">
+                    <div class="table-responsive">
+                        <table class="table table-dark-premium mb-0">
+                            <thead>
+                                <tr>
+                                    <th class="ps-4">Sıra</th>
+                                    <th>Üye</th>
+                                    <th class="text-center">Puan</th>
+                                    <th class="text-center">Toplam Ödünç</th>
+                                    <th class="text-center">Ödenmemiş Ceza</th>
+                                    <th class="text-end pe-4">Seviye</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @if (ViewBag.PuanSiralamasi != null && ViewBag.PuanSiralamasi.Count > 0)
+                                {
+                                    var sira = 1;
+                                    foreach (var item in ViewBag.PuanSiralamasi)
+                                    {
+                                        var puanClass = (int)item.puan >= 80 ? "badge-success-premium" : 
+                                                       (int)item.puan >= 50 ? "badge-info-premium" : 
+                                                       (int)item.puan >= 20 ? "badge-warning-premium" : "badge-danger-premium";
+                                        <tr>
+                                            <td class="ps-4 text-white fw-bold">@(sira++)</td>
+                                            <td class="text-white">@item.adSoyad</td>
+                                            <td class="text-center">
+                                                <span class="@puanClass">@item.puan Puan</span>
+                                            </td>
+                                            <td class="text-center">@item.toplamOdunc</td>
+                                            <td class="text-center">@(String.Format("{0:C2}", (decimal)item.toplamCeza))</td>
+                                            <td class="text-end pe-4">@item.durum</td>
+                                        </tr>
+                                    }
+                                }
+                                else
+                                {
+                                    <tr><td colspan="6" class="text-center py-5 text-muted">Üye verisi bulunamadı.</td></tr>
+                                }
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    .animate-fade-in { animation: fadeIn 0.8s ease-out; }
+    @@keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+
+    .premium-dark-card {
+        background: rgba(15, 23, 42, 0.85);
+        backdrop-filter: blur(25px);
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        border-radius: 24px;
+        box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+    }
+    .table-dark-premium {
+        --bs-table-bg: transparent;
+        --bs-table-color: #e2e8f0;
+    }
+    .table-dark-premium thead th {
+        background: rgba(255, 255, 255, 0.05);
+        color: #94a3b8;
+        font-weight: 700;
+        font-size: 0.75rem;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+        padding: 16px;
+        border-bottom: 2px solid rgba(255, 255, 255, 0.1);
+    }
+    .table-dark-premium tbody td {
+        padding: 16px;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+        color: #f1f5f9 !important;
+        font-weight: 500;
+    }
+    .table-dark-premium tbody tr:hover {
+        background: rgba(255, 255, 255, 0.03);
+    }
+    
+    .badge-danger-premium {
+        background: linear-gradient(135deg, rgba(239, 68, 68, 0.25), rgba(220, 38, 38, 0.2));
+        color: #fca5a5;
+        padding: 10px 16px;
+        border-radius: 12px;
+        font-weight: 700;
+        font-size: 0.8rem;
+        border: 1px solid rgba(239, 68, 68, 0.3);
+        text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+    }
+    .badge-info-premium {
+        background: linear-gradient(135deg, rgba(59, 130, 246, 0.25), rgba(37, 99, 235, 0.2));
+        color: #93c5fd;
+        padding: 10px 16px;
+        border-radius: 12px;
+        font-weight: 700;
+        font-size: 0.8rem;
+        border: 1px solid rgba(59, 130, 246, 0.3);
+        text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+    }
+    .badge-success-premium {
+        background: linear-gradient(135deg, rgba(34, 197, 94, 0.25), rgba(22, 163, 74, 0.2));
+        color: #86efac;
+        padding: 10px 16px;
+        border-radius: 12px;
+        font-weight: 700;
+        font-size: 0.8rem;
+        border: 1px solid rgba(34, 197, 94, 0.3);
+        text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+    }
+    .badge-warning-premium {
+        background: linear-gradient(135deg, rgba(245, 158, 11, 0.25), rgba(217, 119, 6, 0.2));
+        color: #fcd34d;
+        padding: 10px 16px;
+        border-radius: 12px;
+        font-weight: 700;
+        font-size: 0.8rem;
+        border: 1px solid rgba(245, 158, 11, 0.3);
+        text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+    }
+    
+    /* Count badge for stats */
+    .stat-badge {
+        background: linear-gradient(135deg, #6366f1, #8b5cf6);
+        color: white;
+        padding: 8px 14px;
+        border-radius: 20px;
+        font-weight: 700;
+        font-size: 0.85rem;
+        box-shadow: 0 4px 12px rgba(99, 102, 241, 0.4);
+    }
+    
+    /* Stat cards for ceza/tahsilat */
+    .stat-card-premium {
+        background: rgba(15, 23, 42, 0.85);
+        backdrop-filter: blur(25px);
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        border-radius: 20px;
+        padding: 24px;
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+        transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .stat-card-premium:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 12px 40px rgba(0, 0, 0, 0.4);
+    }
+    .stat-icon-wrap {
+        width: 60px;
+        height: 60px;
+        border-radius: 16px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+    }
+    .stat-icon-wrap svg {
+        color: white;
+    }
+    .bg-danger-soft {
+        background: linear-gradient(135deg, rgba(239, 68, 68, 0.3), rgba(220, 38, 38, 0.2));
+        border: 1px solid rgba(239, 68, 68, 0.4);
+    }
+    .bg-success-soft {
+        background: linear-gradient(135deg, rgba(34, 197, 94, 0.3), rgba(22, 163, 74, 0.2));
+        border: 1px solid rgba(34, 197, 94, 0.4);
+    }
+    .bg-warning-soft {
+        background: linear-gradient(135deg, rgba(245, 158, 11, 0.3), rgba(217, 119, 6, 0.2));
+        border: 1px solid rgba(245, 158, 11, 0.4);
+    }
+    .stat-content-wrap {
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+    }
+    .stat-label-premium {
+        color: #94a3b8;
+        font-size: 0.85rem;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+    }
+    .stat-value-premium {
+        font-size: 1.5rem;
+        font-weight: 800;
+    }
+    .text-danger { color: #fca5a5 !important; }
+    .text-success { color: #86efac !important; }
+    .text-warning { color: #fcd34d !important; }
+</style>

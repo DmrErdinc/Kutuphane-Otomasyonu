@@ -1,0 +1,16 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\KutuphaneOtomasyon-DataAccess\KutuphaneOtomasyon-DataAccess.csproj" />
+    <ProjectReference Include="..\KutuphaneOtomasyon-Dto\KutuphaneOtomasyon-Dto.csproj" />
+    <ProjectReference Include="..\KutuphaneOtomasyon-Entity\KutuphaneOtomasyon-Entity.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <RootNamespace>KutuphaneOtomasyon_Bussiness</RootNamespace>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+</Project>

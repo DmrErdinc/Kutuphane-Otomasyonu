@@ -1,0 +1,286 @@
+@model List<KutuphaneOtomasyon_Dto.Dtos.OduncDtos.OduncListeleDto>
+
+@{
+    ViewData["Title"] = "Emanet Takibi";
+}
+
+<div class="animate-fade-in">
+    <div class="row mb-4 align-items-center">
+        <div class="col-lg-6">
+            <h2 class="fw-bold text-white mb-1">Emanet Takibi</h2>
+            <p class="text-muted mb-0">Ödünç verilen kitapları ve iade süreçlerini yönetin.</p>
+        </div>
+        <div class="col-lg-6 text-lg-end mt-3 mt-lg-0">
+            <a asp-action="OduncVer" class="btn btn-add-premium shadow-primary">
+                <svg class="me-2" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M12 4v16m8-8H4"></path></svg>
+                Yeni Ödünç Ver
+            </a>
+        </div>
+    </div>
+
+    <div class="card premium-dark-card border-0 shadow-lg overflow-hidden">
+        <div class="table-responsive">
+            <table class="table table-dark-premium mb-0" id="oduncTable">
+                <thead>
+                    <tr>
+                        <th class="ps-4">
+                            <div class="th-wrapper">
+                                <span class="th-label">ÜYE</span>
+                                <input type="text" class="column-search" placeholder="Ara..." data-column="0">
+                            </div>
+                        </th>
+                        <th>
+                            <div class="th-wrapper">
+                                <span class="th-label">KİTAP / ESER</span>
+                                <input type="text" class="column-search" placeholder="Ara..." data-column="1">
+                            </div>
+                        </th>
+                        <th>
+                            <div class="th-wrapper">
+                                <span class="th-label">VERİLME</span>
+                                <input type="text" class="column-search" placeholder="Ara..." data-column="2">
+                            </div>
+                        </th>
+                        <th>
+                            <div class="th-wrapper">
+                                <span class="th-label">SON TESLİM</span>
+                                <input type="text" class="column-search" placeholder="Ara..." data-column="3">
+                            </div>
+                        </th>
+                        <th>
+                            <div class="th-wrapper">
+                                <span class="th-label">DURUM</span>
+                                <select class="column-search" data-column="4">
+                                    <option value="">Tümü</option>
+                                    <option value="İade Edildi">İade Edildi</option>
+                                    <option value="Okumada">Okumada</option>
+                                    <option value="Gecikti">Gecikti</option>
+                                </select>
+                            </div>
+                        </th>
+                        <th class="text-end pe-4">İŞLEM</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @if (Model != null && Model.Any())
+                    {
+                        @foreach (var item in Model.OrderByDescending(x => x.VerilmeTarihi))
+                        {
+                            <tr class="align-middle">
+                                <td class="ps-4">
+                                    <div class="fw-bold text-white">@item.UyeAdSoyad</div>
+                                    <div class="text-muted extra-small">ID: #@item.OduncId</div>
+                                </td>
+                                <td>
+                                    <div class="text-white">@item.KitapBaslik</div>
+                                </td>
+                                <td class="text-slate-400">@item.VerilmeTarihi.ToString("dd.MM.yyyy")</td>
+                                <td>
+                                    <span class="@(item.IadeTarihi == null && DateTime.Now > item.SonTeslimTarihi ? "text-danger fw-bold" : "text-slate-400")">
+                                        @item.SonTeslimTarihi.ToString("dd.MM.yyyy")
+                                    </span>
+                                </td>
+                                <td>
+                                    @if (item.IadeTarihi != null)
+                                    {
+                                        <span class="badge badge-success-dark">İade Edildi</span>
+                                        <div class="extra-small text-muted mt-1">@item.IadeTarihi?.ToString("dd.MM.yyyy")</div>
+                                    }
+                                    else if (DateTime.Now > item.SonTeslimTarihi)
+                                    {
+                                        <span class="badge badge-danger-dark">Gecikti (@item.GecikmeGunSayisi Gün)</span>
+                                    }
+                                    else
+                                    {
+                                        <span class="badge badge-info-dark">Okumada</span>
+                                    }
+                                </td>
+                                <td class="text-end pe-4">
+                                    @if (item.IadeTarihi == null)
+                                    {
+                                        <button onclick="confirmReturn(@item.OduncId)" class="btn btn-return-premium btn-sm">
+                                            İade Al
+                                        </button>
+                                    }
+                                    else
+                                    {
+                                        <span class="text-success">✓</span>
+                                    }
+                                </td>
+                            </tr>
+                        }
+                    }
+                    else
+                    {
+                        <tr>
+                            <td colspan="6" class="text-center py-5">
+                                <div class="text-muted">Kayıtlı ödünç işlemi bulunmamaktadır.</div>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+<style>
+    .animate-fade-in { animation: fadeIn 0.8s ease-out; }
+    @@keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+
+    .btn-add-premium {
+        background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%);
+        color: white !important;
+        padding: 12px 24px;
+        border-radius: 14px;
+        font-weight: 700;
+        border: none;
+        transition: all 0.3s ease;
+        display: inline-flex;
+        align-items: center;
+    }
+    .btn-add-premium:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 10px 25px rgba(99, 102, 241, 0.4);
+        color: white !important;
+    }
+    .shadow-primary { box-shadow: 0 4px 15px rgba(99, 102, 241, 0.3); }
+
+    .premium-dark-card {
+        background: rgba(15, 23, 42, 0.4);
+        backdrop-filter: blur(25px);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        border-radius: 24px;
+    }
+
+    .table-dark-premium {
+        --bs-table-bg: transparent;
+        --bs-table-color: #cbd5e1;
+        --bs-table-border-color: rgba(255, 255, 255, 0.05);
+    }
+    .table-dark-premium thead th {
+        background: rgba(255, 255, 255, 0.02);
+        padding: 15px;
+        border-bottom: 2px solid rgba(255,255,255,0.08);
+        vertical-align: top;
+    }
+    .table-dark-premium tbody td {
+        padding: 18px 15px;
+        border-bottom: 1px solid rgba(255,255,255,0.03);
+    }
+
+    .th-wrapper {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+    }
+    .th-label {
+        color: #94a3b8;
+        font-weight: 800;
+        font-size: 0.7rem;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+        display: block;
+    }
+
+    .column-search {
+        background: rgba(0, 0, 0, 0.3) !important;
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        color: white !important;
+        padding: 6px 10px;
+        border-radius: 8px;
+        font-size: 0.75rem;
+        width: 100%;
+        transition: all 0.3s ease;
+    }
+    .column-search:focus {
+        background: rgba(0, 0, 0, 0.5) !important;
+        border-color: #6366f1;
+        outline: none;
+        box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.1);
+    }
+    .column-search::placeholder { color: #64748b; }
+    .column-search option { background: #1e293b; color: white; }
+
+    .badge-success-dark { background: rgba(16, 185, 129, 0.1); color: #10b981; padding: 6px 12px; border-radius: 8px; font-weight: 700; font-size: 0.7rem; }
+    .badge-danger-dark { background: rgba(239, 68, 68, 0.1); color: #ef4444; padding: 6px 12px; border-radius: 8px; font-weight: 700; font-size: 0.7rem; }
+    .badge-info-dark { background: rgba(59, 130, 246, 0.1); color: #60a5fa; padding: 6px 12px; border-radius: 8px; font-weight: 700; font-size: 0.7rem; }
+
+    .btn-return-premium {
+        background: rgba(16, 185, 129, 0.1);
+        color: #10b981;
+        border: 1px solid rgba(16, 185, 129, 0.2);
+        border-radius: 10px;
+        padding: 6px 15px;
+        font-weight: 700;
+        transition: all 0.3s ease;
+    }
+    .btn-return-premium:hover {
+        background: #10b981;
+        color: white;
+        transform: translateY(-2px);
+    }
+
+    .text-slate-400 { color: #94a3b8; }
+    .extra-small { font-size: 0.65rem; }
+</style>
+
+@section Scripts {
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script>
+        // Sütun bazlı arama
+        document.addEventListener('DOMContentLoaded', function() {
+            const searchInputs = document.querySelectorAll('.column-search');
+            
+            searchInputs.forEach(input => {
+                input.addEventListener('input', filterTable);
+                input.addEventListener('change', filterTable);
+            });
+
+            function filterTable() {
+                const tbody = document.querySelector('#oduncTable tbody');
+                const rows = tbody.querySelectorAll('tr');
+                
+                rows.forEach(row => {
+                    if (row.cells.length === 1) return; // Skip empty state row
+                    
+                    let showRow = true;
+                    
+                    searchInputs.forEach(input => {
+                        const columnIndex = parseInt(input.dataset.column);
+                        const searchValue = input.value.toLowerCase().trim();
+                        
+                        if (searchValue && row.cells[columnIndex]) {
+                            const cellText = row.cells[columnIndex].textContent.toLowerCase();
+                            if (!cellText.includes(searchValue)) {
+                                showRow = false;
+                            }
+                        }
+                    });
+                    
+                    row.style.display = showRow ? '' : 'none';
+                });
+            }
+        });
+
+        function confirmReturn(id) {
+            Swal.fire({
+                title: 'İade Alınsın mı?',
+                text: "Kitap kopya durumu 'Mevcut' olarak güncellenecektir.",
+                icon: 'question',
+                background: '#0f172a',
+                color: '#fff',
+                showCancelButton: true,
+                confirmButtonColor: '#10b981',
+                cancelButtonColor: '#334155',
+                confirmButtonText: 'Evet, İade Al',
+                cancelButtonText: 'Vazgeç',
+                borderRadius: '20px'
+            }).then((result) => {
+                if (result.isConfirmed) {
+                    window.location.href = '/Odunc/IadeAl/' + id;
+                }
+            })
+        }
+    </script>
+}

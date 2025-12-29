@@ -1,0 +1,394 @@
+[
+  {
+    "ContainingType": "KutuphaneOtomasyon.Controllers.AccountController",
+    "Method": "Login",
+    "RelativePath": "api/Account/Login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "loginDto",
+        "Type": "KutuphaneOtomasyon_Dto.Dtos.AccountDtos.LoginDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "KutuphaneOtomasyon.Controllers.AccountController",
+    "Method": "Register",
+    "RelativePath": "api/Account/Register",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "registerDto",
+        "Type": "KutuphaneOtomasyon_Dto.Dtos.AccountDtos.RegisterDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "KutuphaneOtomasyon.Controllers.CezaController",
+    "Method": "TumCezalar",
+    "RelativePath": "api/Ceza",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "KutuphaneOtomasyon.Controllers.CezaController",
+    "Method": "Istatistikler",
+    "RelativePath": "api/Ceza/Istatistikler",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "KutuphaneOtomasyon.Controllers.CezaController",
+    "Method": "CezaOde",
+    "RelativePath": "api/Ceza/Ode/{cezaId}",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "cezaId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "KutuphaneOtomasyon.Controllers.CezaController",
+    "Method": "OdenmemisCezalar",
+    "RelativePath": "api/Ceza/Odenmemis",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "KutuphaneOtomasyon.Controllers.CezaController",
+    "Method": "PuanSiralamasi",
+    "RelativePath": "api/Ceza/PuanSiralamasi",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "KutuphaneOtomasyon.Controllers.CezaController",
+    "Method": "UyeCezalari",
+    "RelativePath": "api/Ceza/Uye/{uyeId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "uyeId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "KutuphaneOtomasyon.Controllers.KitapController",
+    "Method": "KitapListesi",
+    "RelativePath": "api/Kitap",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "KutuphaneOtomasyon.Controllers.KitapController",
+    "Method": "KitapEkle",
+    "RelativePath": "api/Kitap",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "kitapEkleDto",
+        "Type": "KutuphaneOtomasyon_Dto.Dtos.KitapDtos.KitapEkleDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "KutuphaneOtomasyon.Controllers.KitapController",
+    "Method": "KitapGuncelle",
+    "RelativePath": "api/Kitap",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "kitapGuncelleDto",
+        "Type": "KutuphaneOtomasyon_Dto.Dtos.KitapDtos.KitapGuncelleDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "KutuphaneOtomasyon.Controllers.KitapController",
+    "Method": "KitapSil",
+    "RelativePath": "api/Kitap/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "KutuphaneOtomasyon.Controllers.KitapController",
+    "Method": "KitapGetir",
+    "RelativePath": "api/Kitap/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "KutuphaneOtomasyon.Controllers.KitapKopyaController",
+    "Method": "KopyaEkle",
+    "RelativePath": "api/KitapKopya",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "kopya",
+        "Type": "KutuphaneOtomasyon_Entity.Entities.KitapKopya",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "KutuphaneOtomasyon.Controllers.KitapKopyaController",
+    "Method": "KopyaSil",
+    "RelativePath": "api/KitapKopya/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "KutuphaneOtomasyon.Controllers.KitapKopyaController",
+    "Method": "KitapKopyalari",
+    "RelativePath": "api/KitapKopya/{kitapId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "kitapId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "KutuphaneOtomasyon.Controllers.OduncController",
+    "Method": "TumOduncler",
+    "RelativePath": "api/Odunc",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "KutuphaneOtomasyon.Controllers.OduncController",
+    "Method": "AktifOduncler",
+    "RelativePath": "api/Odunc/AktifOduncler",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "KutuphaneOtomasyon.Controllers.OduncController",
+    "Method": "EnCokOkunanlar",
+    "RelativePath": "api/Odunc/EnCokOkunanlar",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "KutuphaneOtomasyon.Controllers.OduncController",
+    "Method": "IadeAl",
+    "RelativePath": "api/Odunc/IadeAl/{loanId}",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "loanId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "KutuphaneOtomasyon.Controllers.OduncController",
+    "Method": "MevcutKopyalar",
+    "RelativePath": "api/Odunc/MevcutKopyalar",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "KutuphaneOtomasyon.Controllers.OduncController",
+    "Method": "OduncVer",
+    "RelativePath": "api/Odunc/OduncVer",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "KutuphaneOtomasyon_Dto.Dtos.OduncDtos.OduncAlDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "KutuphaneOtomasyon.Controllers.OduncController",
+    "Method": "TestKopyalar",
+    "RelativePath": "api/Odunc/TestKopyalar",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "KutuphaneOtomasyon.Controllers.OduncController",
+    "Method": "UyeBazindaOdunc",
+    "RelativePath": "api/Odunc/UyeBazindaOdunc",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "KutuphaneOtomasyon.Controllers.UyeController",
+    "Method": "UyeListesi",
+    "RelativePath": "api/Uye",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "KutuphaneOtomasyon.Controllers.UyeController",
+    "Method": "UyeEkle",
+    "RelativePath": "api/Uye",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "uyeEkleDto",
+        "Type": "KutuphaneOtomasyon_Dto.Dtos.UyeDtos.UyeEkleDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "KutuphaneOtomasyon.Controllers.UyeController",
+    "Method": "UyeGuncelle",
+    "RelativePath": "api/Uye",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "uyeGuncelleDto",
+        "Type": "KutuphaneOtomasyon_Dto.Dtos.UyeDtos.UyeGuncelleDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "KutuphaneOtomasyon.Controllers.UyeController",
+    "Method": "UyeSil",
+    "RelativePath": "api/Uye/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "KutuphaneOtomasyon.Controllers.UyeController",
+    "Method": "UyeGetir",
+    "RelativePath": "api/Uye/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

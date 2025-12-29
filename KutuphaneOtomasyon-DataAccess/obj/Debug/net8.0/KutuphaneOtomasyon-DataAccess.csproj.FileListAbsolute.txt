@@ -1,0 +1,53 @@
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-DataAccess\bin\Debug\net8.0\KutuphaneOtomasyon-DataAccess.deps.json
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-DataAccess\bin\Debug\net8.0\KutuphaneOtomasyon-DataAccess.runtimeconfig.json
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-DataAccess\bin\Debug\net8.0\KutuphaneOtomasyon-DataAccess.dll
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-DataAccess\bin\Debug\net8.0\KutuphaneOtomasyon-DataAccess.pdb
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-DataAccess\bin\Debug\net8.0\KutuphaneOtomasyon-Entity.dll
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-DataAccess\bin\Debug\net8.0\KutuphaneOtomasyon-Entity.pdb
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-DataAccess\obj\Debug\net8.0\KutuphaneOtomasyon-DataAccess.csproj.AssemblyReference.cache
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-DataAccess\obj\Debug\net8.0\KutuphaneOtomasyon-DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-DataAccess\obj\Debug\net8.0\KutuphaneOtomasyon-DataAccess.AssemblyInfoInputs.cache
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-DataAccess\obj\Debug\net8.0\KutuphaneOtomasyon-DataAccess.AssemblyInfo.cs
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-DataAccess\obj\Debug\net8.0\KutuphaneOtomasyon-DataAccess.csproj.CoreCompileInputs.cache
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-DataAccess\obj\Debug\net8.0\Kutuphan.510DAAE9.Up2Date
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-DataAccess\obj\Debug\net8.0\KutuphaneOtomasyon-DataAccess.dll
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-DataAccess\obj\Debug\net8.0\refint\KutuphaneOtomasyon-DataAccess.dll
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-DataAccess\obj\Debug\net8.0\KutuphaneOtomasyon-DataAccess.pdb
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-DataAccess\obj\Debug\net8.0\KutuphaneOtomasyon-DataAccess.genruntimeconfig.cache
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-DataAccess\obj\Debug\net8.0\ref\KutuphaneOtomasyon-DataAccess.dll
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-DataAccess\bin\Debug\net8.0\KutuphaneOtomasyon-DataAccess.deps.json
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-DataAccess\bin\Debug\net8.0\KutuphaneOtomasyon-DataAccess.runtimeconfig.json
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-DataAccess\bin\Debug\net8.0\KutuphaneOtomasyon-DataAccess.dll
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-DataAccess\bin\Debug\net8.0\KutuphaneOtomasyon-DataAccess.pdb
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-DataAccess\bin\Debug\net8.0\KutuphaneOtomasyon-Entity.dll
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-DataAccess\bin\Debug\net8.0\KutuphaneOtomasyon-Entity.pdb
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-DataAccess\obj\Debug\net8.0\KutuphaneOtomasyon-DataAccess.csproj.AssemblyReference.cache
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-DataAccess\obj\Debug\net8.0\KutuphaneOtomasyon-DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-DataAccess\obj\Debug\net8.0\KutuphaneOtomasyon-DataAccess.AssemblyInfoInputs.cache
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-DataAccess\obj\Debug\net8.0\KutuphaneOtomasyon-DataAccess.AssemblyInfo.cs
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-DataAccess\obj\Debug\net8.0\KutuphaneOtomasyon-DataAccess.csproj.CoreCompileInputs.cache
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-DataAccess\obj\Debug\net8.0\KutuphaneOtomasyon-DataAccess.sourcelink.json
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-DataAccess\obj\Debug\net8.0\Kutuphan.510DAAE9.Up2Date
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-DataAccess\obj\Debug\net8.0\KutuphaneOtomasyon-DataAccess.dll
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-DataAccess\obj\Debug\net8.0\refint\KutuphaneOtomasyon-DataAccess.dll
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-DataAccess\obj\Debug\net8.0\KutuphaneOtomasyon-DataAccess.pdb
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-DataAccess\obj\Debug\net8.0\KutuphaneOtomasyon-DataAccess.genruntimeconfig.cache
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-DataAccess\obj\Debug\net8.0\ref\KutuphaneOtomasyon-DataAccess.dll
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-DataAccess\bin\Debug\net8.0\KutuphaneOtomasyon-DataAccess.deps.json
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-DataAccess\bin\Debug\net8.0\KutuphaneOtomasyon-DataAccess.runtimeconfig.json
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-DataAccess\bin\Debug\net8.0\KutuphaneOtomasyon-DataAccess.dll
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-DataAccess\bin\Debug\net8.0\KutuphaneOtomasyon-DataAccess.pdb
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-DataAccess\bin\Debug\net8.0\KutuphaneOtomasyon-Entity.dll
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-DataAccess\bin\Debug\net8.0\KutuphaneOtomasyon-Entity.pdb
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-DataAccess\obj\Debug\net8.0\KutuphaneOtomasyon-DataAccess.csproj.AssemblyReference.cache
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-DataAccess\obj\Debug\net8.0\KutuphaneOtomasyon-DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-DataAccess\obj\Debug\net8.0\KutuphaneOtomasyon-DataAccess.AssemblyInfoInputs.cache
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-DataAccess\obj\Debug\net8.0\KutuphaneOtomasyon-DataAccess.AssemblyInfo.cs
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-DataAccess\obj\Debug\net8.0\KutuphaneOtomasyon-DataAccess.csproj.CoreCompileInputs.cache
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-DataAccess\obj\Debug\net8.0\KutuphaneOtomasyon-DataAccess.sourcelink.json
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-DataAccess\obj\Debug\net8.0\Kutuphan.510DAAE9.Up2Date
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-DataAccess\obj\Debug\net8.0\KutuphaneOtomasyon-DataAccess.dll
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-DataAccess\obj\Debug\net8.0\refint\KutuphaneOtomasyon-DataAccess.dll
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-DataAccess\obj\Debug\net8.0\KutuphaneOtomasyon-DataAccess.pdb
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-DataAccess\obj\Debug\net8.0\KutuphaneOtomasyon-DataAccess.genruntimeconfig.cache
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-DataAccess\obj\Debug\net8.0\ref\KutuphaneOtomasyon-DataAccess.dll

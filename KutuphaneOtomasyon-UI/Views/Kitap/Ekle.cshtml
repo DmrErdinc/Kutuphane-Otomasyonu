@@ -1,0 +1,146 @@
+@model KutuphaneOtomasyon_Dto.Dtos.KitapDtos.KitapEkleDto
+
+@{
+    ViewData["Title"] = "Yeni Kitap Ekle";
+}
+
+<div class="row justify-content-center animate-fade-in">
+    <div class="col-md-8 col-lg-7">
+        <div class="mb-4">
+            <a asp-action="Index" class="back-link mb-2 d-inline-flex align-items-center">
+                <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M15 19l-7-7 7-7"></path></svg>
+                <span>Envantere Dön</span>
+            </a>
+            <h2 class="fw-bold text-white">Yeni Eser Kaydı</h2>
+            <p class="text-muted">Kütüphaneye kazandırılacak kitabın detaylarını giriniz.</p>
+        </div>
+
+        <div class="card dark-form-card border-0 shadow-lg overflow-hidden">
+            <div class="card-body p-4 p-lg-5">
+                <form asp-action="Ekle" method="post">
+                    <div asp-validation-summary="ModelOnly" class="alert alert-danger-dark mb-4"></div>
+
+                    <div class="row g-4">
+                        <div class="col-md-7">
+                            <label asp-for="Isbn" class="form-label-dark">ISBN NUMARASI</label>
+                            <div class="input-group input-group-dark">
+                                <input asp-for="Isbn" id="IsbnInput" class="form-control" placeholder="9780123456789" />
+                                <button type="button" class="btn btn-dark-action" onclick="generateISBN()" title="ISBN Üret">
+                                    <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path></svg>
+                                </button>
+                            </div>
+                            <span asp-validation-for="Isbn" class="text-danger-small"></span>
+                        </div>
+
+                        <div class="col-md-5">
+                            <label asp-for="Kategori" class="form-label-dark">KATEGORİ</label>
+                            <select asp-for="Kategori" class="form-select select-dark">
+                                <option value="">Seçiniz...</option>
+                                <option value="Roman">Roman</option>
+                                <option value="Tarih">Tarih</option>
+                                <option value="Bilim">Bilim</option>
+                                <option value="Edebiyat">Edebiyat</option>
+                                <option value="Felsefe">Felsefe</option>
+                                <option value="Kişisel Gelişim">Kişisel Gelişim</option>
+                                <option value="Yazılım">Yazılım</option>
+                            </select>
+                            <span asp-validation-for="Kategori" class="text-danger-small"></span>
+                        </div>
+
+                        <div class="col-12">
+                            <label asp-for="Baslik" class="form-label-dark">KİTAP BAŞLIĞI</label>
+                            <input asp-for="Baslik" class="form-control input-dark" placeholder="Kitabın tam adını girin..." />
+                            <span asp-validation-for="Baslik" class="text-danger-small"></span>
+                        </div>
+
+                        <div class="col-md-8">
+                            <label asp-for="Yazar" class="form-label-dark">YAZAR ADI</label>
+                            <input asp-for="Yazar" class="form-control input-dark" placeholder="Yazarın adını ve soyadını girin" />
+                            <span asp-validation-for="Yazar" class="text-danger-small"></span>
+                        </div>
+
+                        <div class="col-md-4">
+                            <label asp-for="YayinYili" class="form-label-dark">YAYIN YILI</label>
+                            <input asp-for="YayinYili" type="number" class="form-control input-dark" value="2024" />
+                            <span asp-validation-for="YayinYili" class="text-danger-small"></span>
+                        </div>
+                    </div>
+
+                    <div class="mt-5">
+                        <button type="submit" class="btn btn-primary-premium w-100 py-3">
+                            Kaydı Tamamla
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    .dark-form-card {
+        background: rgba(255, 255, 255, 0.03);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        border-radius: 28px;
+        backdrop-filter: blur(20px);
+    }
+    .form-label-dark {
+        color: #94a3b8;
+        font-weight: 700;
+        font-size: 0.75rem;
+        letter-spacing: 0.05em;
+        margin-bottom: 8px;
+        display: block;
+    }
+    .input-dark, .select-dark, .input-group-dark .form-control {
+        background: rgba(0,0,0,0.2) !important;
+        border: 1px solid rgba(255,255,255,0.08);
+        color: white !important;
+        border-radius: 12px;
+        padding: 12px 16px;
+    }
+    .input-dark:focus, .select-dark:focus, .input-group-dark .form-control:focus {
+        background: rgba(0,0,0,0.3) !important;
+        border-color: #6366f1;
+        box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.1);
+    }
+    .btn-dark-action {
+        background: rgba(255,255,255,0.05);
+        border: 1px solid rgba(255,255,255,0.08);
+        color: white;
+        border-radius: 0 12px 12px 0 !important;
+    }
+    .btn-dark-action:hover {
+        background: rgba(255,255,255,0.1);
+        color: white;
+    }
+    .btn-primary-premium {
+        background: linear-gradient(135deg, #6366f1 0%, #a855f7 100%) !important;
+        color: white !important;
+        border: none !important;
+        font-weight: 700 !important;
+        transition: all 0.3s ease !important;
+    }
+    .btn-primary-premium:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 10px 20px rgba(99, 102, 241, 0.4);
+    }
+    .text-danger-small { color: #f87171; font-size: 0.75rem; margin-top: 5px; display: block; }
+    .alert-danger-dark { background: rgba(239, 68, 68, 0.1); border: 1px solid rgba(239, 68, 68, 0.2); color: #fca5a5; }
+</style>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+    <script>
+        function generateISBN() {
+            const prefix = "978";
+            let body = "";
+            for (let i = 0; i < 9; i++) body += Math.floor(Math.random() * 10);
+            let isbn12 = prefix + body;
+            let sum = 0;
+            for (let i = 0; i < 12; i++) sum += (i % 2 === 0) ? parseInt(isbn12[i]) : parseInt(isbn12[i]) * 3;
+            let checkDigit = (10 - (sum % 10)) % 10;
+            document.getElementById("IsbnInput").value = isbn12 + checkDigit;
+        }
+    </script>
+}

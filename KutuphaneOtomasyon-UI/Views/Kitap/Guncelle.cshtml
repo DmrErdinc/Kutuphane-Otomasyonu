@@ -1,0 +1,180 @@
+@model KutuphaneOtomasyon_Dto.Dtos.KitapDtos.KitapGuncelleDto
+
+@{
+    ViewData["Title"] = "Kitap Güncelle";
+}
+
+<div class="row justify-content-center animate-fade-in">
+    <div class="col-md-9 col-lg-8 col-xl-7">
+        <div class="mb-4 d-flex align-items-center justify-content-between">
+            <div>
+                <a asp-action="Index" class="back-link mb-2 d-inline-flex align-items-center text-warning">
+                    <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M15 19l-7-7 7-7"></path></svg>
+                    <span>Envantere Dön</span>
+                </a>
+                <h2 class="fw-bold text-white">Eseri Düzenle</h2>
+                <p class="text-muted">Kayıt ID: <span class="text-warning fw-bold">#@Model.KitapId</span> - Arşiv bilgilerini revize edin.</p>
+            </div>
+            <div class="d-none d-md-block">
+                <div class="icon-pulse-wrapper">
+                    <div class="icon-shape-premium bg-gradient-warning shadow-warning">
+                        <svg width="30" height="30" fill="white" viewBox="0 0 24 24"><path d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"></path></svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card premium-dark-card border-0 shadow-2xl overflow-hidden">
+            <div class="card-header-accent bg-warning"></div>
+            <div class="card-body p-4 p-md-5">
+                <form asp-action="Guncelle" method="post">
+                    <input type="hidden" asp-for="KitapId" />
+                    <div asp-validation-summary="ModelOnly" class="alert alert-danger-dark mb-4"></div>
+
+                    <div class="row g-4">
+                        <div class="col-md-6">
+                            <label asp-for="Isbn" class="form-label-premium">ISBN STANDARDI</label>
+                            <div class="input-group-premium">
+                                <input asp-for="Isbn" class="form-control premium-input" placeholder="978..." />
+                            </div>
+                            <span asp-validation-for="Isbn" class="text-danger-premium"></span>
+                        </div>
+
+                        <div class="col-md-6">
+                            <label asp-for="Kategori" class="form-label-premium">KATEGORİ</label>
+                            <select asp-for="Kategori" class="form-select premium-select">
+                                <option value="Roman">Roman</option>
+                                <option value="Tarih">Tarih</option>
+                                <option value="Bilim">Bilim</option>
+                                <option value="Edebiyat">Edebiyat</option>
+                                <option value="Felsefe">Felsefe</option>
+                                <option value="Kişisel Gelişim">Kişisel Gelişim</option>
+                                <option value="Yazılım">Yazılım</option>
+                                <option value="Sanat">Sanat</option>
+                            </select>
+                        </div>
+
+                        <div class="col-12">
+                            <label asp-for="Baslik" class="form-label-premium">ESER BAŞLIĞI</label>
+                            <input asp-for="Baslik" class="form-control premium-input" placeholder="Kitap adını giriniz" />
+                            <span asp-validation-for="Baslik" class="text-danger-premium"></span>
+                        </div>
+
+                        <div class="col-md-8">
+                            <label asp-for="Yazar" class="form-label-premium">YAZAR / MÜELLİF</label>
+                            <input asp-for="Yazar" class="form-control premium-input" placeholder="Yazar adını giriniz" />
+                            <span asp-validation-for="Yazar" class="text-danger-premium"></span>
+                        </div>
+
+                        <div class="col-md-4">
+                            <label asp-for="YayinYili" class="form-label-premium">YAYIN YILI</label>
+                            <input asp-for="YayinYili" type="number" class="form-control premium-input" />
+                            <span asp-validation-for="YayinYili" class="text-danger-premium"></span>
+                        </div>
+                    </div>
+
+                    <div class="mt-5">
+                        <button type="submit" class="btn btn-warning-premium w-100 py-3 shadow-warning">
+                            <svg class="me-2" width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M12 4v16m8-8H4"></path></svg>
+                            Değişiklikleri Veritabanına Kaydet
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    .animate-fade-in { animation: fadeIn 0.6s ease-out; }
+    @@keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+
+    .premium-dark-card {
+        background: rgba(30, 41, 59, 0.7);
+        backdrop-filter: blur(20px);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        border-radius: 30px;
+    }
+
+    .card-header-accent {
+        height: 6px;
+        width: 100%;
+    }
+
+    .form-label-premium {
+        color: #94a3b8;
+        font-weight: 800;
+        font-size: 0.7rem;
+        letter-spacing: 0.1em;
+        margin-bottom: 10px;
+        display: block;
+        text-transform: uppercase;
+    }
+
+    .premium-input, .premium-select {
+        background: rgba(15, 23, 42, 0.6) !important;
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        color: white !important;
+        padding: 14px 20px;
+        border-radius: 15px;
+        transition: all 0.3s ease;
+    }
+
+    .premium-input:focus, .premium-select:focus {
+        background: rgba(15, 23, 42, 0.8) !important;
+        border-color: #f59e0b;
+        box-shadow: 0 0 0 4px rgba(245, 158, 11, 0.15);
+    }
+
+    .icon-shape-premium {
+        width: 60px; height: 60px;
+        border-radius: 20px;
+        display: flex; align-items: center; justify-content: center;
+    }
+
+    .bg-gradient-warning { background: linear-gradient(135deg, #f59e0b 0%, #fbbf24 100%); }
+    .shadow-warning { box-shadow: 0 10px 25px -5px rgba(245, 158, 11, 0.4); }
+
+    .btn-warning-premium {
+        background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+        color: white;
+        border: none;
+        border-radius: 15px;
+        font-weight: 800;
+        font-size: 1rem;
+        transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .btn-warning-premium:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 15px 30px -5px rgba(245, 158, 11, 0.5);
+        color: white;
+    }
+
+    .back-link { text-decoration: none; font-weight: 700; transition: all 0.2s; }
+    .back-link:hover { transform: translateX(-5px); }
+
+    .text-danger-premium { color: #f87171; font-size: 0.75rem; font-weight: 600; margin-top: 6px; display: block; }
+    .alert-danger-dark { background: rgba(239, 68, 68, 0.1); border: 1px solid rgba(239, 68, 68, 0.2); color: #fca5a5; border-radius: 15px; }
+
+    .icon-pulse-wrapper {
+        position: relative;
+    }
+    .icon-pulse-wrapper::after {
+        content: "";
+        position: absolute;
+        top: 0; left: 0; right: 0; bottom: 0;
+        border-radius: 20px;
+        background: #f59e0b;
+        animation: pulse-warning 2s infinite;
+        z-index: -1;
+    }
+    @@keyframes pulse-warning {
+        0% { transform: scale(1); opacity: 0.5; }
+        100% { transform: scale(1.4); opacity: 0; }
+    }
+</style>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

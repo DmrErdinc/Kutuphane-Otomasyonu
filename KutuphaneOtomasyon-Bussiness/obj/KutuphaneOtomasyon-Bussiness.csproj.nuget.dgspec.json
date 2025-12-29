@@ -1,0 +1,312 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\nisan\\OneDrive\\Desktop\\Kutuphane_Otomasyonu\\K-t-phane-Otomasyonu\\KutuphaneOtomasyon-Bussiness\\KutuphaneOtomasyon-Bussiness.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\nisan\\OneDrive\\Desktop\\Kutuphane_Otomasyonu\\K-t-phane-Otomasyonu\\KutuphaneOtomasyon-Bussiness\\KutuphaneOtomasyon-Bussiness.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\nisan\\OneDrive\\Desktop\\Kutuphane_Otomasyonu\\K-t-phane-Otomasyonu\\KutuphaneOtomasyon-Bussiness\\KutuphaneOtomasyon-Bussiness.csproj",
+        "projectName": "KutuphaneOtomasyon-Bussiness",
+        "projectPath": "C:\\Users\\nisan\\OneDrive\\Desktop\\Kutuphane_Otomasyonu\\K-t-phane-Otomasyonu\\KutuphaneOtomasyon-Bussiness\\KutuphaneOtomasyon-Bussiness.csproj",
+        "packagesPath": "C:\\Users\\nisan\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\nisan\\OneDrive\\Desktop\\Kutuphane_Otomasyonu\\K-t-phane-Otomasyonu\\KutuphaneOtomasyon-Bussiness\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\nisan\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\nisan\\OneDrive\\Desktop\\Kutuphane_Otomasyonu\\K-t-phane-Otomasyonu\\KutuphaneOtomasyon-DataAccess\\KutuphaneOtomasyon-DataAccess.csproj": {
+                "projectPath": "C:\\Users\\nisan\\OneDrive\\Desktop\\Kutuphane_Otomasyonu\\K-t-phane-Otomasyonu\\KutuphaneOtomasyon-DataAccess\\KutuphaneOtomasyon-DataAccess.csproj"
+              },
+              "C:\\Users\\nisan\\OneDrive\\Desktop\\Kutuphane_Otomasyonu\\K-t-phane-Otomasyonu\\KutuphaneOtomasyon-Dto\\KutuphaneOtomasyon-Dto.csproj": {
+                "projectPath": "C:\\Users\\nisan\\OneDrive\\Desktop\\Kutuphane_Otomasyonu\\K-t-phane-Otomasyonu\\KutuphaneOtomasyon-Dto\\KutuphaneOtomasyon-Dto.csproj"
+              },
+              "C:\\Users\\nisan\\OneDrive\\Desktop\\Kutuphane_Otomasyonu\\K-t-phane-Otomasyonu\\KutuphaneOtomasyon-Entity\\KutuphaneOtomasyon-Entity.csproj": {
+                "projectPath": "C:\\Users\\nisan\\OneDrive\\Desktop\\Kutuphane_Otomasyonu\\K-t-phane-Otomasyonu\\KutuphaneOtomasyon-Entity\\KutuphaneOtomasyon-Entity.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.101/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\nisan\\OneDrive\\Desktop\\Kutuphane_Otomasyonu\\K-t-phane-Otomasyonu\\KutuphaneOtomasyon-DataAccess\\KutuphaneOtomasyon-DataAccess.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\nisan\\OneDrive\\Desktop\\Kutuphane_Otomasyonu\\K-t-phane-Otomasyonu\\KutuphaneOtomasyon-DataAccess\\KutuphaneOtomasyon-DataAccess.csproj",
+        "projectName": "KutuphaneOtomasyon-DataAccess",
+        "projectPath": "C:\\Users\\nisan\\OneDrive\\Desktop\\Kutuphane_Otomasyonu\\K-t-phane-Otomasyonu\\KutuphaneOtomasyon-DataAccess\\KutuphaneOtomasyon-DataAccess.csproj",
+        "packagesPath": "C:\\Users\\nisan\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\nisan\\OneDrive\\Desktop\\Kutuphane_Otomasyonu\\K-t-phane-Otomasyonu\\KutuphaneOtomasyon-DataAccess\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\nisan\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\nisan\\OneDrive\\Desktop\\Kutuphane_Otomasyonu\\K-t-phane-Otomasyonu\\KutuphaneOtomasyon-Entity\\KutuphaneOtomasyon-Entity.csproj": {
+                "projectPath": "C:\\Users\\nisan\\OneDrive\\Desktop\\Kutuphane_Otomasyonu\\K-t-phane-Otomasyonu\\KutuphaneOtomasyon-Entity\\KutuphaneOtomasyon-Entity.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.AspNetCore.Identity.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[8.0.11, )"
+            },
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[8.0.11, )"
+            },
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[8.0.11, )"
+            },
+            "Microsoft.EntityFrameworkCore.Tools": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[8.0.11, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.101/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\nisan\\OneDrive\\Desktop\\Kutuphane_Otomasyonu\\K-t-phane-Otomasyonu\\KutuphaneOtomasyon-Dto\\KutuphaneOtomasyon-Dto.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\nisan\\OneDrive\\Desktop\\Kutuphane_Otomasyonu\\K-t-phane-Otomasyonu\\KutuphaneOtomasyon-Dto\\KutuphaneOtomasyon-Dto.csproj",
+        "projectName": "KutuphaneOtomasyon-Dto",
+        "projectPath": "C:\\Users\\nisan\\OneDrive\\Desktop\\Kutuphane_Otomasyonu\\K-t-phane-Otomasyonu\\KutuphaneOtomasyon-Dto\\KutuphaneOtomasyon-Dto.csproj",
+        "packagesPath": "C:\\Users\\nisan\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\nisan\\OneDrive\\Desktop\\Kutuphane_Otomasyonu\\K-t-phane-Otomasyonu\\KutuphaneOtomasyon-Dto\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\nisan\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\nisan\\OneDrive\\Desktop\\Kutuphane_Otomasyonu\\K-t-phane-Otomasyonu\\KutuphaneOtomasyon-Entity\\KutuphaneOtomasyon-Entity.csproj": {
+                "projectPath": "C:\\Users\\nisan\\OneDrive\\Desktop\\Kutuphane_Otomasyonu\\K-t-phane-Otomasyonu\\KutuphaneOtomasyon-Entity\\KutuphaneOtomasyon-Entity.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.101/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\nisan\\OneDrive\\Desktop\\Kutuphane_Otomasyonu\\K-t-phane-Otomasyonu\\KutuphaneOtomasyon-Entity\\KutuphaneOtomasyon-Entity.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\nisan\\OneDrive\\Desktop\\Kutuphane_Otomasyonu\\K-t-phane-Otomasyonu\\KutuphaneOtomasyon-Entity\\KutuphaneOtomasyon-Entity.csproj",
+        "projectName": "KutuphaneOtomasyon-Entity",
+        "projectPath": "C:\\Users\\nisan\\OneDrive\\Desktop\\Kutuphane_Otomasyonu\\K-t-phane-Otomasyonu\\KutuphaneOtomasyon-Entity\\KutuphaneOtomasyon-Entity.csproj",
+        "packagesPath": "C:\\Users\\nisan\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\nisan\\OneDrive\\Desktop\\Kutuphane_Otomasyonu\\K-t-phane-Otomasyonu\\KutuphaneOtomasyon-Entity\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\nisan\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.Extensions.Identity.Stores": {
+              "target": "Package",
+              "version": "[8.0.11, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.101/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

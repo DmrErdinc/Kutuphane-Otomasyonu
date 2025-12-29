@@ -1,0 +1,242 @@
+﻿@{
+    ViewData["Title"] = "Ana Sayfa";
+}
+
+<div class="animate-fade-in">
+    <div class="hero-section mb-5">
+        <h1 class="display-4 fw-bold text-white mb-3">
+            Hoş Geldiniz, <span class="text-gradient">@User.Identity?.Name</span>
+        </h1>
+        <p class="lead text-muted">LibroNet Kütüphane Yönetim Sistemi'ne hoş geldiniz. Kütüphanenizi profesyonelce yönetin.</p>
+    </div>
+
+    <div class="row g-4 mb-5">
+        <!-- Kitap Envanteri Card -->
+        <div class="col-md-6 col-lg-3">
+            <div class="stat-card stat-card-primary">
+                <div class="stat-icon">
+                    <svg width="32" height="32" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25"></path></svg>
+                </div>
+                <div class="stat-content">
+                    <h3 class="stat-label">KİTAP ENVANTERİ</h3>
+                    <p class="stat-value">...</p>
+                    <p class="stat-desc">Sistemdeki toplam kayıtlı eser sayısı</p>
+                </div>
+                <a href="/Kitap/Index" class="stat-link">
+                    Envantere Git
+                    <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"></path></svg>
+                </a>
+            </div>
+        </div>
+
+        <!-- Aktif Üyeler Card -->
+        <div class="col-md-6 col-lg-3">
+            <div class="stat-card stat-card-success">
+                <div class="stat-icon">
+                    <svg width="32" height="32" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"></path></svg>
+                </div>
+                <div class="stat-content">
+                    <h3 class="stat-label">AKTİF ÜYELER</h3>
+                    <p class="stat-value">...</p>
+                    <p class="stat-desc">Kütüphanenizin kullanıcı sayısı</p>
+                </div>
+                <a href="/Uye/Index" class="stat-link">
+                    Üyeleri Gör
+                    <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"></path></svg>
+                </a>
+            </div>
+        </div>
+
+        <!-- Toplam Ödünç Card -->
+        <div class="col-md-6 col-lg-3">
+            <div class="stat-card stat-card-warning">
+                <div class="stat-icon">
+                    <svg width="32" height="32" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+                </div>
+                <div class="stat-content">
+                    <h3 class="stat-label">TOPLAM ÖDÜNÇ</h3>
+                    <p class="stat-value">...</p>
+                    <p class="stat-desc">Bu ay teslim edilen kitap adedi</p>
+                </div>
+                <a href="/Odunc/Index" class="stat-link">
+                    Emanetleri Gör
+                    <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"></path></svg>
+                </a>
+            </div>
+        </div>
+
+        <!-- Raporlar Card -->
+        <div class="col-md-6 col-lg-3">
+            <div class="stat-card stat-card-info">
+                <div class="stat-icon">
+                    <svg width="32" height="32" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path></svg>
+                </div>
+                <div class="stat-content">
+                    <h3 class="stat-label">RAPORLAR</h3>
+                    <p class="stat-value">Analiz</p>
+                    <p class="stat-desc">Kütüphane kullanım istatistikleri</p>
+                </div>
+                <a href="/Rapor/Index" class="stat-link">
+                    Raporları İncele
+                    <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"></path></svg>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Quick Actions -->
+    <div class="row g-4">
+        <div class="col-lg-12">
+            <div class="card premium-dark-card border-0 p-4">
+                <h4 class="text-white fw-bold mb-4">Hızlı İşlemler</h4>
+                <div class="row g-3">
+                    <div class="col-md-3">
+                        <a href="/Kitap/Ekle" class="quick-action-btn">
+                            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 4v16m8-8H4"></path></svg>
+                            <span>Yeni Kitap Ekle</span>
+                        </a>
+                    </div>
+                    <div class="col-md-3">
+                        <a href="/Uye/Ekle" class="quick-action-btn">
+                            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M18 9v3m0 0v3m0-3h3m-3 0h-3m-2-5a4 4 0 11-8 0 4 4 0 018 0zM3 20a6 6 0 0112 0v1H3v-1z"></path></svg>
+                            <span>Yeni Üye Kaydet</span>
+                        </a>
+                    </div>
+                    <div class="col-md-3">
+                        <a href="/Odunc/OduncVer" class="quick-action-btn">
+                            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                            <span>Kitap Ödünç Ver</span>
+                        </a>
+                    </div>
+                    <div class="col-md-3">
+                        <a href="/Rapor/Index" class="quick-action-btn">
+                            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M7 12l3-3 3 3 4-4M8 21l4-4 4 4M3 4h18M4 4h16v12a1 1 0 01-1 1H5a1 1 0 01-1-1V4z"></path></svg>
+                            <span>Raporları Görüntüle</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    .animate-fade-in { animation: fadeIn 0.8s ease-out; }
+    @@keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+
+    .hero-section {
+        padding: 40px 0;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    }
+    .text-gradient {
+        background: linear-gradient(135deg, #6366f1 0%, #a855f7 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+    }
+
+    .stat-card {
+        background: rgba(15, 23, 42, 0.4);
+        backdrop-filter: blur(25px);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        border-radius: 24px;
+        padding: 30px;
+        position: relative;
+        overflow: hidden;
+        transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    }
+    .stat-card::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 4px;
+        background: linear-gradient(90deg, var(--card-color-1), var(--card-color-2));
+    }
+    .stat-card:hover {
+        transform: translateY(-8px);
+        border-color: rgba(255, 255, 255, 0.15);
+    }
+
+    .stat-card-primary { --card-color-1: #6366f1; --card-color-2: #8b5cf6; }
+    .stat-card-success { --card-color-1: #10b981; --card-color-2: #059669; }
+    .stat-card-warning { --card-color-1: #f59e0b; --card-color-2: #d97706; }
+    .stat-card-info { --card-color-1: #3b82f6; --card-color-2: #2563eb; }
+
+    .stat-icon {
+        width: 64px;
+        height: 64px;
+        border-radius: 16px;
+        background: linear-gradient(135deg, var(--card-color-1), var(--card-color-2));
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        margin-bottom: 20px;
+    }
+
+    .stat-content {
+        margin-bottom: 20px;
+    }
+    .stat-label {
+        color: #94a3b8;
+        font-size: 0.75rem;
+        font-weight: 800;
+        letter-spacing: 0.05em;
+        margin-bottom: 8px;
+    }
+    .stat-value {
+        color: white;
+        font-size: 2rem;
+        font-weight: 800;
+        margin-bottom: 4px;
+    }
+    .stat-desc {
+        color: #64748b;
+        font-size: 0.85rem;
+        margin: 0;
+    }
+
+    .stat-link {
+        color: var(--card-color-1);
+        text-decoration: none;
+        font-weight: 700;
+        font-size: 0.9rem;
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        transition: all 0.3s ease;
+    }
+    .stat-link:hover {
+        gap: 10px;
+        color: var(--card-color-2);
+    }
+
+    .premium-dark-card {
+        background: rgba(15, 23, 42, 0.4);
+        backdrop-filter: blur(25px);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        border-radius: 24px;
+    }
+
+    .quick-action-btn {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        padding: 16px 20px;
+        background: rgba(255, 255, 255, 0.03);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        border-radius: 16px;
+        color: white;
+        text-decoration: none;
+        font-weight: 600;
+        transition: all 0.3s ease;
+    }
+    .quick-action-btn:hover {
+        background: rgba(99, 102, 241, 0.1);
+        border-color: rgba(99, 102, 241, 0.3);
+        transform: translateY(-2px);
+        color: #818cf8;
+    }
+</style>

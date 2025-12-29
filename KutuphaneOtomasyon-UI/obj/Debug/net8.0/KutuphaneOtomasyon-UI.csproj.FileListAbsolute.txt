@@ -1,0 +1,166 @@
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-UI\bin\Debug\net8.0\appsettings.Development.json
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-UI\bin\Debug\net8.0\appsettings.json
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-UI\bin\Debug\net8.0\KutuphaneOtomasyon-UI.staticwebassets.runtime.json
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-UI\bin\Debug\net8.0\KutuphaneOtomasyon-UI.staticwebassets.endpoints.json
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-UI\bin\Debug\net8.0\KutuphaneOtomasyon-UI.exe
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-UI\bin\Debug\net8.0\KutuphaneOtomasyon-UI.deps.json
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-UI\bin\Debug\net8.0\KutuphaneOtomasyon-UI.runtimeconfig.json
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-UI\bin\Debug\net8.0\KutuphaneOtomasyon-UI.dll
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-UI\bin\Debug\net8.0\KutuphaneOtomasyon-UI.pdb
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-UI\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.Internal.dll
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-UI\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-UI\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-UI\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-UI\bin\Debug\net8.0\Microsoft.Extensions.Identity.Core.dll
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-UI\bin\Debug\net8.0\Microsoft.Extensions.Identity.Stores.dll
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-UI\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-UI\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-UI\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-UI\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-UI\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-UI\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-UI\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-UI\bin\Debug\net8.0\Newtonsoft.Json.dll
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-UI\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-UI\bin\Debug\net8.0\KutuphaneOtomasyon-Dto.dll
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-UI\bin\Debug\net8.0\KutuphaneOtomasyon-Entity.dll
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-UI\bin\Debug\net8.0\KutuphaneOtomasyon-Dto.pdb
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-UI\bin\Debug\net8.0\KutuphaneOtomasyon-Entity.pdb
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-UI\obj\Debug\net8.0\KutuphaneOtomasyon-UI.csproj.AssemblyReference.cache
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-UI\obj\Debug\net8.0\rpswa.dswa.cache.json
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-UI\obj\Debug\net8.0\KutuphaneOtomasyon-UI.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-UI\obj\Debug\net8.0\KutuphaneOtomasyon-UI.AssemblyInfoInputs.cache
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-UI\obj\Debug\net8.0\KutuphaneOtomasyon-UI.AssemblyInfo.cs
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-UI\obj\Debug\net8.0\KutuphaneOtomasyon-UI.csproj.CoreCompileInputs.cache
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-UI\obj\Debug\net8.0\KutuphaneOtomasyon-UI.MvcApplicationPartsAssemblyInfo.cache
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-UI\obj\Debug\net8.0\KutuphaneOtomasyon-UI.RazorAssemblyInfo.cache
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-UI\obj\Debug\net8.0\KutuphaneOtomasyon-UI.RazorAssemblyInfo.cs
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-UI\obj\Debug\net8.0\rjimswa.dswa.cache.json
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-UI\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-UI\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-UI\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-UI\obj\Debug\net8.0\scopedcss\bundle\KutuphaneOtomasyon-UI.styles.css
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-UI\obj\Debug\net8.0\scopedcss\projectbundle\KutuphaneOtomasyon-UI.bundle.scp.css
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-UI\obj\Debug\net8.0\staticwebassets.build.json
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-UI\obj\Debug\net8.0\staticwebassets.build.json.cache
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-UI\obj\Debug\net8.0\staticwebassets.development.json
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-UI\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-UI\obj\Debug\net8.0\Kutuphan.F31BBF5A.Up2Date
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-UI\obj\Debug\net8.0\KutuphaneOtomasyon-UI.dll
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-UI\obj\Debug\net8.0\refint\KutuphaneOtomasyon-UI.dll
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-UI\obj\Debug\net8.0\KutuphaneOtomasyon-UI.pdb
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-UI\obj\Debug\net8.0\KutuphaneOtomasyon-UI.genruntimeconfig.cache
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-UI\obj\Debug\net8.0\ref\KutuphaneOtomasyon-UI.dll
+C:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-UI\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\bin\Debug\net8.0\appsettings.json
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\bin\Debug\net8.0\KutuphaneOtomasyon-UI.staticwebassets.runtime.json
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\bin\Debug\net8.0\KutuphaneOtomasyon-UI.staticwebassets.endpoints.json
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\bin\Debug\net8.0\KutuphaneOtomasyon-UI.exe
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\bin\Debug\net8.0\KutuphaneOtomasyon-UI.deps.json
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\bin\Debug\net8.0\KutuphaneOtomasyon-UI.runtimeconfig.json
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\bin\Debug\net8.0\KutuphaneOtomasyon-UI.dll
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\bin\Debug\net8.0\KutuphaneOtomasyon-UI.pdb
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.Internal.dll
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\bin\Debug\net8.0\Microsoft.Extensions.Identity.Core.dll
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\bin\Debug\net8.0\Microsoft.Extensions.Identity.Stores.dll
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\bin\Debug\net8.0\KutuphaneOtomasyon-Dto.dll
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\bin\Debug\net8.0\KutuphaneOtomasyon-Entity.dll
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\bin\Debug\net8.0\KutuphaneOtomasyon-Dto.pdb
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\bin\Debug\net8.0\KutuphaneOtomasyon-Entity.pdb
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\obj\Debug\net8.0\KutuphaneOtomasyon-UI.csproj.AssemblyReference.cache
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\obj\Debug\net8.0\KutuphaneOtomasyon-UI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\obj\Debug\net8.0\KutuphaneOtomasyon-UI.AssemblyInfoInputs.cache
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\obj\Debug\net8.0\KutuphaneOtomasyon-UI.AssemblyInfo.cs
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\obj\Debug\net8.0\KutuphaneOtomasyon-UI.csproj.CoreCompileInputs.cache
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\obj\Debug\net8.0\KutuphaneOtomasyon-UI.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\obj\Debug\net8.0\KutuphaneOtomasyon-UI.RazorAssemblyInfo.cache
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\obj\Debug\net8.0\KutuphaneOtomasyon-UI.RazorAssemblyInfo.cs
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\obj\Debug\net8.0\KutuphaneOtomasyon-UI.sourcelink.json
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\obj\Debug\net8.0\scopedcss\bundle\KutuphaneOtomasyon-UI.styles.css
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\obj\Debug\net8.0\scopedcss\projectbundle\KutuphaneOtomasyon-UI.bundle.scp.css
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\obj\Debug\net8.0\staticwebassets\msbuild.KutuphaneOtomasyon-UI.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\obj\Debug\net8.0\staticwebassets\msbuild.KutuphaneOtomasyon-UI.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\obj\Debug\net8.0\staticwebassets\msbuild.build.KutuphaneOtomasyon-UI.props
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.KutuphaneOtomasyon-UI.props
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.KutuphaneOtomasyon-UI.props
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\obj\Debug\net8.0\Kutuphan.F31BBF5A.Up2Date
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\obj\Debug\net8.0\KutuphaneOtomasyon-UI.dll
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\obj\Debug\net8.0\refint\KutuphaneOtomasyon-UI.dll
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\obj\Debug\net8.0\KutuphaneOtomasyon-UI.pdb
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\obj\Debug\net8.0\KutuphaneOtomasyon-UI.genruntimeconfig.cache
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\obj\Debug\net8.0\ref\KutuphaneOtomasyon-UI.dll
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\bin\Debug\net8.0\appsettings.json
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\bin\Debug\net8.0\KutuphaneOtomasyon-UI.staticwebassets.endpoints.json
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\bin\Debug\net8.0\KutuphaneOtomasyon-UI.staticwebassets.runtime.json
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\bin\Debug\net8.0\KutuphaneOtomasyon-UI.exe
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\bin\Debug\net8.0\KutuphaneOtomasyon-UI.deps.json
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\bin\Debug\net8.0\KutuphaneOtomasyon-UI.runtimeconfig.json
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\bin\Debug\net8.0\KutuphaneOtomasyon-UI.dll
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\bin\Debug\net8.0\KutuphaneOtomasyon-UI.pdb
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.Internal.dll
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\bin\Debug\net8.0\Microsoft.Extensions.Identity.Core.dll
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\bin\Debug\net8.0\Microsoft.Extensions.Identity.Stores.dll
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\bin\Debug\net8.0\KutuphaneOtomasyon-Dto.dll
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\bin\Debug\net8.0\KutuphaneOtomasyon-Entity.dll
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\bin\Debug\net8.0\KutuphaneOtomasyon-Dto.pdb
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\bin\Debug\net8.0\KutuphaneOtomasyon-Entity.pdb
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\obj\Debug\net8.0\KutuphaneOtomasyon-UI.csproj.AssemblyReference.cache
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\obj\Debug\net8.0\KutuphaneOtomasyon-UI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\obj\Debug\net8.0\KutuphaneOtomasyon-UI.AssemblyInfoInputs.cache
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\obj\Debug\net8.0\KutuphaneOtomasyon-UI.AssemblyInfo.cs
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\obj\Debug\net8.0\KutuphaneOtomasyon-UI.csproj.CoreCompileInputs.cache
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\obj\Debug\net8.0\KutuphaneOtomasyon-UI.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\obj\Debug\net8.0\KutuphaneOtomasyon-UI.RazorAssemblyInfo.cache
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\obj\Debug\net8.0\KutuphaneOtomasyon-UI.RazorAssemblyInfo.cs
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\obj\Debug\net8.0\KutuphaneOtomasyon-UI.sourcelink.json
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\obj\Debug\net8.0\scopedcss\bundle\KutuphaneOtomasyon-UI.styles.css
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\obj\Debug\net8.0\scopedcss\projectbundle\KutuphaneOtomasyon-UI.bundle.scp.css
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\obj\Debug\net8.0\staticwebassets\msbuild.KutuphaneOtomasyon-UI.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\obj\Debug\net8.0\staticwebassets\msbuild.KutuphaneOtomasyon-UI.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\obj\Debug\net8.0\staticwebassets\msbuild.build.KutuphaneOtomasyon-UI.props
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.KutuphaneOtomasyon-UI.props
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.KutuphaneOtomasyon-UI.props
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\obj\Debug\net8.0\Kutuphan.F31BBF5A.Up2Date
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\obj\Debug\net8.0\KutuphaneOtomasyon-UI.dll
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\obj\Debug\net8.0\refint\KutuphaneOtomasyon-UI.dll
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\obj\Debug\net8.0\KutuphaneOtomasyon-UI.pdb
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\obj\Debug\net8.0\KutuphaneOtomasyon-UI.genruntimeconfig.cache
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-UI\obj\Debug\net8.0\ref\KutuphaneOtomasyon-UI.dll

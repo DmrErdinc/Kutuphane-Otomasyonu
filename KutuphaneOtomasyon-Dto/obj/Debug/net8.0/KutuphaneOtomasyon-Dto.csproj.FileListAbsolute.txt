@@ -1,0 +1,47 @@
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-Dto\bin\Debug\net8.0\KutuphaneOtomasyon-Dto.deps.json
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-Dto\bin\Debug\net8.0\KutuphaneOtomasyon-Dto.dll
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-Dto\bin\Debug\net8.0\KutuphaneOtomasyon-Dto.pdb
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-Dto\bin\Debug\net8.0\KutuphaneOtomasyon-Entity.dll
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-Dto\bin\Debug\net8.0\KutuphaneOtomasyon-Entity.pdb
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-Dto\obj\Debug\net8.0\KutuphaneOtomasyon-Dto.csproj.AssemblyReference.cache
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-Dto\obj\Debug\net8.0\KutuphaneOtomasyon-Dto.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-Dto\obj\Debug\net8.0\KutuphaneOtomasyon-Dto.AssemblyInfoInputs.cache
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-Dto\obj\Debug\net8.0\KutuphaneOtomasyon-Dto.AssemblyInfo.cs
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-Dto\obj\Debug\net8.0\KutuphaneOtomasyon-Dto.csproj.CoreCompileInputs.cache
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-Dto\obj\Debug\net8.0\Kutuphan.4CF2E6D5.Up2Date
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-Dto\obj\Debug\net8.0\KutuphaneOtomasyon-Dto.dll
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-Dto\obj\Debug\net8.0\refint\KutuphaneOtomasyon-Dto.dll
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-Dto\obj\Debug\net8.0\KutuphaneOtomasyon-Dto.pdb
+c:\Users\mehme\source\repos\KutuphaneOtomasyon\KutuphaneOtomasyon-Dto\obj\Debug\net8.0\ref\KutuphaneOtomasyon-Dto.dll
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-Dto\bin\Debug\net8.0\KutuphaneOtomasyon-Dto.deps.json
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-Dto\bin\Debug\net8.0\KutuphaneOtomasyon-Dto.dll
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-Dto\bin\Debug\net8.0\KutuphaneOtomasyon-Dto.pdb
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-Dto\bin\Debug\net8.0\KutuphaneOtomasyon-Entity.dll
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-Dto\bin\Debug\net8.0\KutuphaneOtomasyon-Entity.pdb
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-Dto\obj\Debug\net8.0\KutuphaneOtomasyon-Dto.csproj.AssemblyReference.cache
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-Dto\obj\Debug\net8.0\KutuphaneOtomasyon-Dto.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-Dto\obj\Debug\net8.0\KutuphaneOtomasyon-Dto.AssemblyInfoInputs.cache
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-Dto\obj\Debug\net8.0\KutuphaneOtomasyon-Dto.AssemblyInfo.cs
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-Dto\obj\Debug\net8.0\KutuphaneOtomasyon-Dto.csproj.CoreCompileInputs.cache
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-Dto\obj\Debug\net8.0\KutuphaneOtomasyon-Dto.sourcelink.json
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-Dto\obj\Debug\net8.0\Kutuphan.4CF2E6D5.Up2Date
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-Dto\obj\Debug\net8.0\KutuphaneOtomasyon-Dto.dll
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-Dto\obj\Debug\net8.0\refint\KutuphaneOtomasyon-Dto.dll
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-Dto\obj\Debug\net8.0\KutuphaneOtomasyon-Dto.pdb
+C:\Users\nisan\OneDrive\Desktop\Yeni klasör\K-t-phane-Otomasyonu\KutuphaneOtomasyon-Dto\obj\Debug\net8.0\ref\KutuphaneOtomasyon-Dto.dll
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-Dto\bin\Debug\net8.0\KutuphaneOtomasyon-Dto.deps.json
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-Dto\bin\Debug\net8.0\KutuphaneOtomasyon-Dto.dll
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-Dto\bin\Debug\net8.0\KutuphaneOtomasyon-Dto.pdb
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-Dto\bin\Debug\net8.0\KutuphaneOtomasyon-Entity.dll
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-Dto\bin\Debug\net8.0\KutuphaneOtomasyon-Entity.pdb
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-Dto\obj\Debug\net8.0\KutuphaneOtomasyon-Dto.csproj.AssemblyReference.cache
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-Dto\obj\Debug\net8.0\KutuphaneOtomasyon-Dto.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-Dto\obj\Debug\net8.0\KutuphaneOtomasyon-Dto.AssemblyInfoInputs.cache
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-Dto\obj\Debug\net8.0\KutuphaneOtomasyon-Dto.AssemblyInfo.cs
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-Dto\obj\Debug\net8.0\KutuphaneOtomasyon-Dto.csproj.CoreCompileInputs.cache
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-Dto\obj\Debug\net8.0\KutuphaneOtomasyon-Dto.sourcelink.json
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-Dto\obj\Debug\net8.0\Kutuphan.4CF2E6D5.Up2Date
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-Dto\obj\Debug\net8.0\KutuphaneOtomasyon-Dto.dll
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-Dto\obj\Debug\net8.0\refint\KutuphaneOtomasyon-Dto.dll
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-Dto\obj\Debug\net8.0\KutuphaneOtomasyon-Dto.pdb
+C:\Users\nisan\OneDrive\Desktop\Kutuphane_Otomasyonu\K-t-phane-Otomasyonu\KutuphaneOtomasyon-Dto\obj\Debug\net8.0\ref\KutuphaneOtomasyon-Dto.dll

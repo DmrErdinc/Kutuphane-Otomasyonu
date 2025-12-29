@@ -1,0 +1,173 @@
+@model List<KutuphaneOtomasyon_Dto.Dtos.UyeDtos.UyeListeleDto>
+
+@{
+    ViewData["Title"] = "Üye Yönetimi";
+}
+
+<div class="animate-fade-in">
+    <div class="row mb-5 align-items-center">
+        <div class="col-lg-6">
+            <h2 class="fw-bold text-white mb-1">Üye Yönetimi</h2>
+            <p class="text-muted mb-0">Kütüphane üyelerini takip edin ve yeni kayıtlar oluşturun.</p>
+        </div>
+        <div class="col-lg-6 text-lg-end mt-3 mt-lg-0">
+            <a asp-action="Ekle" class="btn btn-add-premium shadow-primary">
+                <svg class="me-2" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M18 9v3m0 0v3m0-3h3m-3 0h-3m-2-5a4 4 0 11-8 0 4 4 0 018 0zM3 20a6 6 0 0112 0v1H3v-1z"></path></svg>
+                Yeni Üye Kaydı
+            </a>
+        </div>
+    </div>
+
+    @if (Model != null && Model.Any())
+    {
+        <div class="row g-4">
+            @foreach (var item in Model)
+            {
+                <div class="col-md-6 col-xl-4">
+                    <div class="card uye-dark-card h-100 border-0 shadow-lg overflow-hidden @(item.TurText == "Yonetici" ? "border-staff-admin" : "")">
+                        <div class="card-body p-4 position-relative">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <div class="avatar-circles bg-gradient-indigo">
+                                    <span class="text-white fw-bold">@(item.AdSoyad.Substring(0, 1).ToUpper())</span>
+                                </div>
+                                <div class="d-flex flex-column align-items-end gap-1">
+                                    <span class="badge @(item.TurText == "Okuyucu" ? "badge-info-dark" : "badge-warning-dark")">@item.TurText</span>
+                                    <span class="badge @(item.DurumText == "Aktif" ? "badge-success-dark" : "badge-danger-dark")">@item.DurumText</span>
+                                </div>
+                            </div>
+                            
+                            <h4 class="uye-name text-white mb-1">@item.AdSoyad</h4>
+                            <p class="text-muted small mb-4">Üye ID: #@item.UyeId</p>
+
+                            <div class="uye-info-list mb-4">
+                                <div class="d-flex align-items-center text-slate-400 mb-2">
+                                    <svg class="me-2" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                                    <span class="small">@item.Email</span>
+                                </div>
+                                <div class="d-flex align-items-center text-slate-400">
+                                    <svg class="me-2" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+                                    <span class="small">@item.Telefon</span>
+                                </div>
+                            </div>
+
+                            <div class="d-flex justify-content-end align-items-center mt-auto pt-3 border-top border-slate-800">
+                                <div class="admin-actions">
+                                    <a asp-action="Guncelle" asp-route-id="@item.UyeId" class="btn btn-icon-dark text-primary" title="Düzenle">
+                                        <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"></path></svg>
+                                    </a>
+                                    @* <button onclick="confirmDelete(@item.UyeId)" class="btn btn-icon-dark text-danger ms-1" title="Sil">
+                                        <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"></path></svg>
+                                    </button> *@
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    }
+    else
+    {
+        <div class="empty-state-dark text-center py-5 rounded-5 mt-4">
+            <div class="empty-icon-glow mb-4 text-primary">
+                <svg width="60" height="60" fill="none" stroke="currentColor" stroke-width="1" viewBox="0 0 24 24"><path d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+            </div>
+            <h3 class="fw-bold text-white">Hiç Üye Yok</h3>
+            <p class="text-muted">Kütüphanenize henüz kimse kayıt olmamış. İlk üyeyi şimdi ekleyin!</p>
+            <a asp-action="Ekle" class="btn btn-primary-premium btn-lg mt-3 px-5">Yeni Üye Kaydet</a>
+        </div>
+    }
+</div>
+
+<style>
+    .animate-fade-in { animation: fadeIn 0.8s ease-out; }
+    @@keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+
+    .btn-add-premium {
+        background: linear-gradient(135deg, #6366f1 0%, #a855f7 100%);
+        color: white;
+        padding: 12px 28px;
+        border-radius: 14px;
+        font-weight: 700;
+        border: none;
+        transition: all 0.3s ease;
+    }
+    .btn-add-premium:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 10px 25px rgba(99, 102, 241, 0.4);
+        color: white;
+    }
+
+    .uye-dark-card {
+        background: rgba(255, 255, 255, 0.03);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        border-radius: 24px;
+        transition: all 0.4s ease;
+    }
+    .uye-dark-card:hover {
+        transform: translateY(-8px);
+        background: rgba(255, 255, 255, 0.05);
+        border-color: rgba(99, 102, 241, 0.2);
+    }
+
+    .border-staff-admin { border-top: 4px solid #f59e0b !important; }
+
+    .avatar-circles {
+        width: 48px; height: 48px;
+        border-radius: 14px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.2rem;
+    }
+    .bg-gradient-indigo { background: linear-gradient(135deg, #6366f1 0%, #4338ca 100%); }
+
+    .badge-success-dark { background: rgba(16, 185, 129, 0.1); color: #10b981; padding: 6px 12px; border-radius: 8px; font-weight: 700; font-size: 0.7rem; }
+    .badge-danger-dark { background: rgba(239, 68, 68, 0.1); color: #ef4444; padding: 6px 12px; border-radius: 8px; font-weight: 700; font-size: 0.7rem; }
+    .badge-info-dark { background: rgba(59, 130, 246, 0.1); color: #60a5fa; padding: 6px 12px; border-radius: 8px; font-weight: 700; font-size: 0.7rem; }
+    .badge-warning-dark { background: rgba(245, 158, 11, 0.1); color: #f59e0b; padding: 6px 12px; border-radius: 8px; font-weight: 700; font-size: 0.7rem; }
+
+    .uye-name { font-weight: 800; letter-spacing: -0.5px; }
+    .text-slate-400 { color: #94a3b8; }
+    .border-slate-800 { border-color: rgba(255,255,255,0.05) !important; }
+
+    .btn-icon-dark {
+        width: 38px; height: 38px;
+        border-radius: 10px;
+        background: rgba(255,255,255,0.03);
+        border: 1px solid rgba(255,255,255,0.07);
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        transition: all 0.2s;
+    }
+    .btn-icon-dark:hover { background: rgba(255,255,255,0.1); transform: scale(1.1); }
+
+    .empty-state-dark { background: rgba(255,255,255,0.02); border: 2px dashed rgba(255,255,255,0.08); }
+    .empty-icon-glow { filter: drop-shadow(0 0 15px rgba(99, 102, 241, 0.3)); }
+</style>
+
+@section Scripts {
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script>
+        function confirmDelete(id) {
+            Swal.fire({
+                title: 'Emin misiniz?',
+                text: "Bu üye kaydı kalıcı olarak silinecektir.",
+                icon: 'warning',
+                background: '#0f172a',
+                color: '#fff',
+                showCancelButton: true,
+                confirmButtonColor: '#ef4444',
+                cancelButtonColor: '#334155',
+                confirmButtonText: 'Evet, Sil!',
+                cancelButtonText: 'Vazgeç',
+                borderRadius: '20px'
+            }).then((result) => {
+                if (result.isConfirmed) {
+                    window.location.href = '/Uye/Sil/' + id;
+                }
+            })
+        }
+    </script>
+}
