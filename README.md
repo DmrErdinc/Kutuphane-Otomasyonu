@@ -1,4 +1,14 @@
-# LibroNet - Kütüphane Otomasyon Sistemi
+# LibroNet — Library Management System
+
+**C# · ASP.NET Core 8 Web API · MVC · Entity Framework Core · SQL**
+
+A web-based library management application for cataloguing books and physical copies, member registration, loan and return workflows, and reporting. The project demonstrates API/UI separation, role-based access, relational database design and database-level transaction workflows.
+
+[Developer portfolio](https://github.com/DmrErdinc)
+
+> Security note: the documented registration code is for local demonstration only. Replace any default credentials and disable publicly accessible administrator registration before deployment.
+
+## Türkçe dokümantasyon
 
 ## 🚀 Projeyi Çalıştırma Adımları
 
@@ -148,8 +158,8 @@ dotnet build
 
 ## 📧 İletişim
 
-Proje Sahibi: [Adınız]
-Email: [Email Adresiniz]
+Proje Sahibi: [Erdinç Demir](https://github.com/DmrErdinc)
+Portföy: [ED Software](https://www.edsoftwaree.com/)
 
 ---
 **LibroNet** - Modern Kütüphane Yönetim Sistemi 📚
